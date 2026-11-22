@@ -1,4 +1,8 @@
 {
+ "abenteueroase|steglitz": [
+  52.4587,
+  13.3474
+ ],
  "abenteueroase|steglitz-zehlendorf": [
   52.4587,
   13.3474
@@ -39,6 +43,7 @@
   52.5492,
   13.4156
  ],
+ "blauezitrone - kunstatelier für kinder und events|friedenau": null,
  "britzer garten|neukölln": [
   52.4338,
   13.4173
@@ -83,11 +88,19 @@
   13.3889
  ],
  "friendship in the feld|weißensee": null,
+ "galli theater berlin|mitte": [
+  52.5258,
+  13.3944
+ ],
  "gertrud-junge-bibliothek|buckow": [
   52.4257,
   13.4621
  ],
  "goerzwerk|steglitz-zehlendorf": [
+  52.4123,
+  13.2781
+ ],
+ "goerzwerk|zehlendorf": [
   52.4123,
   13.2781
  ],
@@ -119,6 +132,10 @@
  "kindermusiktheater e.v.|reinickendorf": null,
  "kindermusiktheater e.v.|waidmannslust": null,
  "kindermusiktheater e.v.|wittenau": null,
+ "klax|prenzlauer berg": [
+  52.5852,
+  13.375
+ ],
  "kungerkiezinitiative e.v., berlin treptow|treptow": null,
  "kungerkiezinitiative e.v.|treptow-köpenick": null,
  "kurt mühlenhaupt museum|kreuzberg": [
@@ -128,6 +145,7 @@
  "labsaal, waidmannslust|reinickendorf": null,
  "laura la risa|kreuzberg": null,
  "lohmühleninsel, flutgraben|kreuzberg": null,
+ "lohmühleninsel, flutgraben|treptow-köpenick": null,
  "markusplatz, steglitz|steglitz": [
   52.4492,
   13.3422
@@ -183,6 +201,10 @@
  "nochmall|tempelhof-schöneberg": [
   52.5691,
   13.3279
+ ],
+ "odeon kino|schöneberg": [
+  52.4821,
+  13.3496
  ],
  "odeon kino|tempelhof-schöneberg": [
   52.4821,
@@ -241,6 +263,7 @@
   52.5874,
   13.279
  ],
+ "theater coq au vin|mitte": null,
  "theater der kleinen form, berlin friedrichshain|friedrichshain-kreuzberg": [
   52.5118,
   13.4488
@@ -262,9 +285,17 @@
  "theater jaro gbr|charlottenburg-wilmersdorf": null,
  "theater jaro gbr|wilmersdorf": null,
  "ufer des flutgrabens|kreuzberg": null,
+ "vierfelderhof|gatow": [
+  52.4827,
+  13.172
+ ],
  "vierfelderhof|spandau": [
   52.4827,
   13.172
+ ],
+ "villa donnersmarck|zehlendorf": [
+  52.4272,
+  13.2582
  ],
  "wolfdietrich-schnurre-bibliothek, berlin weißensee|weißensee": [
   52.5477,
@@ -276,5 +307,9 @@
  "zimmer 16|pankow": [
   52.5655,
   13.4014
+ ],
+ "zirkus mond|friedrichshain": [
+  52.5041,
+  13.4556
  ]
 }
