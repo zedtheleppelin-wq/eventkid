@@ -19,6 +19,10 @@
   52.5195,
   13.3988
  ],
+ "astrid-lindgren-bühne, berlin oberschöneweide|oberschöneweide": [
+  52.4611,
+  13.549
+ ],
  "astrid-lindgren-bühne, berlin oberschöneweide|treptow-köpenick": [
   52.4611,
   13.549
@@ -95,15 +99,25 @@
   52.4318,
   13.4159
  ],
+ "friedrichstadt-palast berlin, berlin mitte|mitte": [
+  52.5239,
+  13.3889
+ ],
  "friedrichstadt-palast berlin|mitte": [
   52.5239,
   13.3889
  ],
+ "friendship in the feld, berlin prenzlauer berg|prenzlauer berg": null,
  "friendship in the feld|weißensee": null,
+ "futurium|mitte": [
+  52.5239,
+  13.3743
+ ],
  "galli theater berlin|mitte": [
   52.5258,
   13.3944
  ],
+ "gertrud-junge-bibliothek, berlin buckow|neukölln": null,
  "gertrud-junge-bibliothek|buckow": [
   52.4257,
   13.4621
@@ -140,6 +154,8 @@
   52.5633,
   13.3963
  ],
+ "kindermusiktheater e.v., berlin waidmannslust|reinickendorf": null,
+ "kindermusiktheater e.v., berlin waidmannslust|waidmannslust": null,
  "kindermusiktheater e.v., berlin wittenau|reinickendorf": null,
  "kindermusiktheater e.v.|reinickendorf": null,
  "kindermusiktheater e.v.|waidmannslust": null,
@@ -182,6 +198,10 @@
   52.525,
   13.3694
  ],
+ "monbijou theater, berlin mitte|mitte": [
+  52.5231,
+  13.3948
+ ],
  "monbijou theater|mitte": [
   52.5231,
   13.3948
@@ -189,6 +209,10 @@
  "mouse & bear books|friedrichshain": [
   52.508,
   13.4668
+ ],
+ "nachbarschaftshaus urbanstraße, berlin kreuzberg|kreuzberg": [
+  52.493,
+  13.4076
  ],
  "nachbarschaftshaus urbanstraße|kreuzberg": [
   52.493,
@@ -250,10 +274,15 @@
   52.5316,
   13.3987
  ],
+ "punch l'ne club, berlin tiergarten|tiergarten": null,
  "raquel|charlottenburg": null,
  "reinickendorf|reinickendorf": [
   52.5712,
   13.3456
+ ],
+ "schaubude berlin, berlin prenzlauer berg|prenzlauer berg": [
+  52.5409,
+  13.4391
  ],
  "schaubude berlin|prenzlauer berg": [
   52.5409,
@@ -273,6 +302,11 @@
  ],
  "stadtbibliothek friedrichshain-kreuzberg, berlin friedrichshain|friedrichshain": null,
  "stadtbibliothek friedrichshain-kreuzberg|kreuzberg": null,
+ "stadtbibliothek mitte berlin, berlin wedding|wedding": null,
+ "stadtbibliothek neukölln, berlin britz|britz": [
+  52.4367,
+  13.446
+ ],
  "stadtbibliothek pankow, berlin prenzlauer berg|prenzlauer berg": [
   52.5418,
   13.4408
