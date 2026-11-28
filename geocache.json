@@ -15,6 +15,10 @@
   52.6072,
   13.3635
  ],
+ "alte fasanerie lübars|waidmannslust": [
+  52.6072,
+  13.3635
+ ],
  "altes museum, berlin mitte|mitte": [
   52.5195,
   13.3988
@@ -47,6 +51,10 @@
   52.5433,
   13.3516
  ],
+ "berlin friedrichshain|friedrichshain": [
+  52.5104,
+  13.4349
+ ],
  "berlin oberschöneweide|treptow-köpenick": [
   52.4676,
   13.5278
@@ -54,6 +62,14 @@
  "berlin prenzlauer berg|prenzlauer berg": [
   52.5492,
   13.4156
+ ],
+ "biergarten jockel, berlin kreuzberg|friedrichshain kreuzberg": [
+  52.4917,
+  13.439
+ ],
+ "biergarten jockel, berlin kreuzberg|kreuzberg": [
+  52.4917,
+  13.439
  ],
  "blauezitrone - kunstatelier für kinder und events|friedenau": null,
  "britzer garten|neukölln": [
@@ -139,6 +155,7 @@
   52.5186,
   13.3414
  ],
+ "hexenberg ensemble, berlin mitte|mitte": null,
  "jugendkunstschule atrium|wittenau": null,
  "junges tanzhaus berlin, berlin neukölln|neukölln": [
   52.4839,
@@ -169,6 +186,7 @@
   13.386
  ],
  "kungerkiezinitiative e.v., berlin treptow|treptow": null,
+ "kungerkiezinitiative e.v., berlin treptow|treptow-köpenick": null,
  "kungerkiezinitiative e.v.|treptow-köpenick": null,
  "kurt mühlenhaupt museum|kreuzberg": [
   52.4877,
@@ -178,6 +196,7 @@
   52.5329,
   13.4322
  ],
+ "labsaal, berlin waidmannslust|reinickendorf": null,
  "labsaal, waidmannslust|reinickendorf": null,
  "laura la risa|kreuzberg": null,
  "lohmühleninsel, flutgraben|kreuzberg": null,
@@ -274,6 +293,7 @@
   52.5316,
   13.3987
  ],
+ "punch l'ne club, berlin tiergarten|mitte": null,
  "punch l'ne club, berlin tiergarten|tiergarten": null,
  "raquel|charlottenburg": null,
  "reinickendorf|reinickendorf": [
@@ -288,6 +308,7 @@
   52.5409,
   13.4391
  ],
+ "schmidts tivoli gmbh, berlin tiergarten|tiergarten": null,
  "schwartzsche villa, steglitz|steglitz": [
   52.4569,
   13.3194
@@ -299,6 +320,10 @@
  "schwartzsche villa|steglitz-zehlendorf": [
   52.4569,
   13.3194
+ ],
+ "späth’sche baumschulen, berlin baumschulenweg|treptow-köpenick": [
+  52.4523,
+  13.4731
  ],
  "stadtbibliothek friedrichshain-kreuzberg, berlin friedrichshain|friedrichshain": null,
  "stadtbibliothek friedrichshain-kreuzberg|kreuzberg": null,
@@ -351,6 +376,10 @@
   13.279
  ],
  "theater coq au vin|mitte": null,
+ "theater der kleinen form, berlin friedrichshain|friedrichshain": [
+  52.5118,
+  13.4488
+ ],
  "theater der kleinen form, berlin friedrichshain|friedrichshain-kreuzberg": [
   52.5118,
   13.4488
@@ -400,6 +429,7 @@
   52.5655,
   13.4014
  ],
+ "zirkus cabuwazi, berlin hohenschönhausen|lichtenberg": null,
  "zirkus mond|friedrichshain": [
   52.5041,
   13.4556
