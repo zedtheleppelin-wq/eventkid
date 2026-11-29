@@ -19,6 +19,10 @@
   52.6072,
   13.3635
  ],
+ "alte nationalgalerie, berlin mitte|mitte": [
+  52.5209,
+  13.3983
+ ],
  "altes museum, berlin mitte|mitte": [
   52.5195,
   13.3988
@@ -138,6 +142,7 @@
   52.4257,
   13.4621
  ],
+ "glittery’s magical world|köpenick": null,
  "goerzwerk|steglitz-zehlendorf": [
   52.4123,
   13.2781
@@ -181,12 +186,14 @@
   52.5852,
   13.375
  ],
+ "kleine lotte kinderkonzerthaus, berlin pankow|pankow": null,
  "kreuzberg|kreuzberg": [
   52.4861,
   13.386
  ],
  "kungerkiezinitiative e.v., berlin treptow|treptow": null,
  "kungerkiezinitiative e.v., berlin treptow|treptow-köpenick": null,
+ "kungerkiezinitiative e.v.|treptow": null,
  "kungerkiezinitiative e.v.|treptow-köpenick": null,
  "kurt mühlenhaupt museum|kreuzberg": [
   52.4877,
@@ -309,6 +316,7 @@
   13.4391
  ],
  "schmidts tivoli gmbh, berlin tiergarten|tiergarten": null,
+ "schmidts tivoli gmbh|tiergarten": null,
  "schwartzsche villa, steglitz|steglitz": [
   52.4569,
   13.3194
@@ -384,6 +392,10 @@
   52.5118,
   13.4488
  ],
+ "theater der kleinen form|friedrichshain": [
+  52.5118,
+  13.4488
+ ],
  "theater des westens, berlin charlottenburg|charlottenburg": [
   52.5059,
   13.329
@@ -418,6 +430,10 @@
   52.4272,
   13.2582
  ],
+ "wintergarten berlin|tiergarten": [
+  52.5022,
+  13.3646
+ ],
  "wolfdietrich-schnurre-bibliothek, berlin weißensee|weißensee": [
   52.5477,
   13.4528
@@ -430,6 +446,11 @@
   13.4014
  ],
  "zirkus cabuwazi, berlin hohenschönhausen|lichtenberg": null,
+ "zirkus cabuwazi, berlin kreuzberg|kreuzberg": null,
+ "zirkus cabuwazi|kreuzberg": [
+  52.404,
+  13.5327
+ ],
  "zirkus mond|friedrichshain": [
   52.5041,
   13.4556
