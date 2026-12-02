@@ -1,6 +1,6 @@
 {
   "status": {
-    "letzteSuche": "2026-11-30T18:28:34+01:00",
+    "letzteSuche": "2026-12-02T01:27:32+01:00",
     "horizontTage": 28
   },
   "events": [
@@ -116,117 +116,6 @@
       "id": "2026-11-28-besuch-vom-weihnachtsmann-bei-karls-in-e"
     },
     {
-      "titel": "Comic-Lesung mit Frank Flöthmann",
-      "datum": "2026-11-30",
-      "zeit": "10:00",
-      "ort": "Stadtbibliothek Pankow",
-      "bezirk": "Prenzlauer Berg",
-      "kategorien": [
-        "kunst",
-        "indoor"
-      ],
-      "alter": "",
-      "preis": "",
-      "beschreibung": "Comic-Lesung für die ganze Familie.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-11-30T18:28:34+01:00",
-      "link": "https://www.kindaling.de/lesungen/comic-lesung-mit-frank-floethmann/berlin-prenzlauer-berg",
-      "lat": 52.5418,
-      "lng": 13.4408,
-      "imRing": true,
-      "pankow": true,
-      "id": "2026-11-30-comic-lesung-mit-frank-floethmann"
-    },
-    {
-      "titel": "Baby Book Club",
-      "datum": "2026-11-30",
-      "zeit": "10:30",
-      "ort": "Mouse & Bear Books",
-      "bezirk": "Friedrichshain",
-      "kategorien": [
-        "indoor"
-      ],
-      "alter": "ab 0 Jahren",
-      "alterVon": 0,
-      "preis": "ab 3 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-11-30T18:28:34+01:00",
-      "link": "https://www.kindaling.de/veranstaltungen/berlin",
-      "lat": 52.508,
-      "lng": 13.4668,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-11-30-baby-book-club"
-    },
-    {
-      "titel": "Bilderbuchkino mit den Drag Queens Kaey & Vivienne Lovecraft",
-      "datum": "2026-11-30",
-      "zeit": "16:30",
-      "ort": "Stadtbibliothek Friedrichshain-Kreuzberg",
-      "bezirk": "Kreuzberg",
-      "kategorien": [
-        "indoor",
-        "theater",
-        "kunst"
-      ],
-      "alter": "ab 3 Jahren",
-      "alterVon": 3,
-      "preis": "ab 0 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-11-30T18:28:34+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/bilderbuchkino-mit-den-drag-queens-kaey-vivienne-lovecraft-mittelpunktbibliothek-wilhelm-liebknecht-namik-kemal/berlin-kreuzberg",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-11-30-bilderbuchkino-mit-den-drag-queens-kaey-"
-    },
-    {
-      "titel": "Mirabilia",
-      "datum": "2026-11-30",
-      "zeit": "",
-      "ort": "Junges Tanzhaus Berlin",
-      "bezirk": "Neukölln",
-      "kategorien": [
-        "theater"
-      ],
-      "alter": "ab 0 Jahren",
-      "alterVon": 0,
-      "preis": "ab 8 €",
-      "beschreibung": "Tanztheaterstück für die ganze Familie.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-11-30T18:28:34+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/mirabilia/berlin-neukoelln",
-      "lat": 52.4839,
-      "lng": 13.4226,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-11-30-mirabilia"
-    },
-    {
-      "titel": "Bücherkiste und Liederreise: Lesung und Musik für Babys",
-      "datum": "2026-12-01",
-      "zeit": "10:00",
-      "ort": "Stadtbibliothek Pankow",
-      "bezirk": "Prenzlauer Berg",
-      "kategorien": [
-        "indoor",
-        "musik"
-      ],
-      "alter": "ab 0 Jahren",
-      "alterVon": 0,
-      "preis": "ab 0 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-11-30T18:28:34+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/buecherkiste-und-liederreise-lesung-und-musik-fuer-babys-und/berlin-prenzlauer-berg",
-      "lat": 52.5418,
-      "lng": 13.4408,
-      "imRing": true,
-      "pankow": true,
-      "id": "2026-12-01-buecherkiste-und-liederreise-lesung-und-"
-    },
-    {
       "titel": "Coca-Cola Weihnachtstrucks",
       "datum": "2026-12-01",
       "zeit": "",
@@ -248,32 +137,121 @@
       "id": "2026-12-01-coca-cola-weihnachtstrucks"
     },
     {
+      "titel": "Bilderbuchkino",
+      "datum": "2026-12-02",
+      "zeit": "",
+      "ort": "Stadtbibliothek Pankow",
+      "bezirk": "Weißensee",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "",
+      "beschreibung": "Bilderbuchkino für Kinder ab 4 Jahren in der Stadtbibliothek.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-02T01:27:32+01:00",
+      "link": "https://www.kindaling.de/lesungen/bilderbuchkino-06a97bd4-62b9-4fff-969c-ea032b537648/berlin-weissensee",
+      "lat": 52.5418,
+      "lng": 13.4408,
+      "imRing": true,
+      "pankow": true,
+      "id": "2026-12-02-bilderbuchkino"
+    },
+    {
       "titel": "Die Maus im Porzellanladen",
-      "datum": "2026-12-01",
+      "datum": "2026-12-02",
       "zeit": "",
       "ort": "ATZE Musiktheater",
       "bezirk": "Wedding",
       "kategorien": [
         "indoor",
-        "theater",
-        "musik"
+        "theater"
       ],
       "alter": "ab 4 Jahren",
       "alterVon": 4,
       "preis": "ab 10 €",
-      "beschreibung": "",
+      "beschreibung": "Ein Theaterstück für die ganze Familie im ATZE Musiktheater.",
       "quelle": "kindaling.de",
-      "gefunden": "2026-11-30T18:28:34+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
+      "gefunden": "2026-12-02T01:27:32+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/die-maus-im-porzellanladen-atze-musiktheater/berlin-wedding",
       "lat": 52.5433,
       "lng": 13.3516,
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-01-die-maus-im-porzellanladen"
+      "id": "2026-12-02-die-maus-im-porzellanladen"
     },
     {
       "titel": "Die Weihnachtsgans Auguste",
-      "datum": "2026-12-01",
+      "datum": "2026-12-02",
+      "zeit": "",
+      "ort": "SCHAUBUDE BERLIN",
+      "bezirk": "Prenzlauer Berg",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 5 Jahren",
+      "alterVon": 5,
+      "preis": "ab 5 €",
+      "beschreibung": "Weihnachtliches Theaterstück für Kinder ab 5 Jahren.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-02T01:27:32+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/die-weihnachtsgans-auguste-berlin-prenzlauer-berg/berlin-prenzlauer-berg",
+      "lat": 52.5409,
+      "lng": 13.4391,
+      "imRing": true,
+      "pankow": true,
+      "id": "2026-12-02-die-weihnachtsgans-auguste"
+    },
+    {
+      "titel": "WOCHE-WOCHE",
+      "datum": "2026-12-02",
+      "zeit": "",
+      "ort": "Grips Theater",
+      "bezirk": "Tiergarten",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 6 Jahren",
+      "alterVon": 6,
+      "preis": "ab 10 €",
+      "beschreibung": "Theateraufführung für Kinder ab 6 Jahren im Grips Theater.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-02T01:27:32+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/woche-woche/berlin-tiergarten",
+      "lat": 52.5186,
+      "lng": 13.3414,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-02-woche-woche"
+    },
+    {
+      "titel": "Der Tannenbaum - mit Pierre Schäfer",
+      "datum": "2026-12-03",
+      "zeit": "",
+      "ort": "Fido - Die Bühne im Bergmannkiez",
+      "bezirk": "Kreuzberg",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "ab 5 €",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-02T01:27:32+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/der-tannenbaum-mit-pierre-schaefer/berlin-kreuzberg",
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-03-der-tannenbaum-mit-pierre-schaefer"
+    },
+    {
+      "titel": "Die Weihnachtsgans Auguste",
+      "datum": "2026-12-03",
       "zeit": "",
       "ort": "SCHAUBUDE BERLIN",
       "bezirk": "Prenzlauer Berg",
@@ -286,13 +264,13 @@
       "preis": "ab 5 €",
       "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-11-30T18:28:34+01:00",
-      "link": "https://www.kindaling.de/weihnachtsmaerkte/berlin",
+      "gefunden": "2026-12-02T01:27:32+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/die-weihnachtsgans-auguste-berlin-prenzlauer-berg/berlin-prenzlauer-berg",
       "lat": 52.5409,
       "lng": 13.4391,
       "imRing": true,
       "pankow": true,
-      "id": "2026-12-01-die-weihnachtsgans-auguste"
+      "id": "2026-12-03-die-weihnachtsgans-auguste"
     },
     {
       "titel": "Baby an Bord – Stimme an!",

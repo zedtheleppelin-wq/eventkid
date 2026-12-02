@@ -162,6 +162,7 @@
  ],
  "hexenberg ensemble, berlin mitte|mitte": null,
  "hops und hopsi kinderprogramm|marzahn": null,
+ "hops und hopsi kinderprogramm|spandau": null,
  "jugendkunstschule atrium|wittenau": null,
  "junges tanzhaus berlin, berlin neukölln|neukölln": [
   52.4839,
@@ -220,6 +221,10 @@
  "markusplatz|steglitz-zehlendorf": [
   52.4492,
   13.3422
+ ],
+ "moabit|mitte": [
+  52.5301,
+  13.3425
  ],
  "moabit|moabit": [
   52.525,
@@ -419,6 +424,7 @@
  "theater jaro gbr|wilmersdorf": null,
  "tomorrow minds lab|berlin": null,
  "ufer des flutgrabens|kreuzberg": null,
+ "ufer des flutgrabens|treptow-köpenick": null,
  "vierfelderhof|gatow": [
   52.4827,
   13.172
