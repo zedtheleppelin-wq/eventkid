@@ -143,6 +143,7 @@
   13.4621
  ],
  "glittery’s magical world|köpenick": null,
+ "glittery’s magical world|treptow-köpenick": null,
  "goerzwerk|steglitz-zehlendorf": [
   52.4123,
   13.2781
@@ -181,6 +182,7 @@
  "kindermusiktheater e.v., berlin waidmannslust|reinickendorf": null,
  "kindermusiktheater e.v., berlin waidmannslust|waidmannslust": null,
  "kindermusiktheater e.v., berlin wittenau|reinickendorf": null,
+ "kindermusiktheater e.v., labsaal|reinickendorf": null,
  "kindermusiktheater e.v.|reinickendorf": null,
  "kindermusiktheater e.v.|waidmannslust": null,
  "kindermusiktheater e.v.|wittenau": null,
@@ -306,6 +308,10 @@
   52.5316,
   13.3987
  ],
+ "potsdamer platz|mitte": [
+  52.5098,
+  13.3756
+ ],
  "punch l'ne club, berlin tiergarten|mitte": null,
  "punch l'ne club, berlin tiergarten|tiergarten": null,
  "raquel|charlottenburg": null,
@@ -322,6 +328,7 @@
   13.4391
  ],
  "schmidts tivoli gmbh, berlin tiergarten|tiergarten": null,
+ "schmidts tivoli gmbh, punch l ne club|mitte": null,
  "schmidts tivoli gmbh|tiergarten": null,
  "schwartzsche villa, steglitz|steglitz": [
   52.4569,
@@ -443,6 +450,7 @@
   52.4272,
   13.2582
  ],
+ "waterland gmbh|reinickendorf": null,
  "wintergarten berlin|tiergarten": [
   52.5022,
   13.3646
