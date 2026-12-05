@@ -1,6 +1,6 @@
 {
   "status": {
-    "letzteSuche": "2026-12-04T07:23:41+01:00",
+    "letzteSuche": "2026-12-05T15:44:11+01:00",
     "horizontTage": 28
   },
   "events": [
@@ -137,185 +137,6 @@
       "id": "2026-12-01-coca-cola-weihnachtstrucks"
     },
     {
-      "titel": "Der Tannenbaum - mit Pierre Schäfer",
-      "datum": "2026-12-04",
-      "zeit": "10:00",
-      "ort": "Fido - Die Bühne im Bergmannkiez",
-      "bezirk": "Kreuzberg",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "ab 5 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-04T07:23:41+01:00",
-      "link": "https://www.kindaling.de/veranstaltungen/berlin",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-04-der-tannenbaum-mit-pierre-schaefer"
-    },
-    {
-      "titel": "Komm spielen: Lego education",
-      "datum": "2026-12-04",
-      "zeit": "10:00",
-      "ort": "Stadtbibliothek Pankow",
-      "bezirk": "Prenzlauer Berg",
-      "kategorien": [
-        "indoor",
-        "kunst"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-04T07:23:41+01:00",
-      "link": "https://www.kindaling.de/veranstaltungen/berlin",
-      "lat": 52.5418,
-      "lng": 13.4408,
-      "imRing": true,
-      "pankow": true,
-      "id": "2026-12-04-komm-spielen-lego-education"
-    },
-    {
-      "titel": "Krabbelgruppe im Nachbarschaftshaus Urbanstraße",
-      "datum": "2026-12-04",
-      "zeit": "10:00",
-      "ort": "Nachbarschaftshaus Urbanstraße",
-      "bezirk": "Kreuzberg",
-      "kategorien": [
-        "indoor"
-      ],
-      "alter": "ab 0 Jahren",
-      "alterVon": 0,
-      "preis": "ab 0 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-04T07:23:41+01:00",
-      "link": "https://www.kindaling.de/sonstige-veranstaltungen/krabbelgruppe-im-nachbarschaftshaus-urbanstrasse/berlin-kreuzberg",
-      "lat": 52.493,
-      "lng": 13.4076,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-04-krabbelgruppe-im-nachbarschaftshaus-urba"
-    },
-    {
-      "titel": "Weihnachten mit Bibi & Tina",
-      "datum": "2026-12-04",
-      "zeit": "ab 15 €",
-      "ort": "Theater des Westens",
-      "bezirk": "Charlottenburg-Wilmersdorf",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 3 Jahren",
-      "alterVon": 3,
-      "preis": "ab 15 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-04T07:23:41+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
-      "lat": 52.5059,
-      "lng": 13.329,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-04-weihnachten-mit-bibi-tina"
-    },
-    {
-      "titel": "Die Weihnachtsbäckerei - Das Musical",
-      "datum": "2026-12-04",
-      "zeit": "ab 32,90 €",
-      "ort": "Schmidts Tivoli GmbH, Punch L ne Club",
-      "bezirk": "Mitte",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "ab 32,90 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-04T07:23:41+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/die-weihnachtsbaeckerei-das-musical-punch-l-ne-club-berlin/berlin-tiergarten",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-04-die-weihnachtsbaeckerei-das-musical"
-    },
-    {
-      "titel": "SPOOKY Charlottenburg",
-      "datum": "2026-12-04",
-      "zeit": "ab 9,80 €",
-      "ort": "Friedrichstadt-Palast Berlin",
-      "bezirk": "Mitte",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 5 Jahren",
-      "alterVon": 5,
-      "preis": "ab 9,80 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-04T07:23:41+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
-      "lat": 52.5239,
-      "lng": 13.3889,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-04-spooky-charlottenburg"
-    },
-    {
-      "titel": "Baby an Bord – Stimme an!",
-      "datum": "2026-12-04",
-      "zeit": "",
-      "ort": "Stadtbibliothek Pankow",
-      "bezirk": "Prenzlauer Berg",
-      "kategorien": [
-        "indoor",
-        "musik",
-        "fest"
-      ],
-      "alter": "",
-      "preis": "unbekannt",
-      "beschreibung": "Ein musikalisches Fest für die ganze Familie mit Baby und Kleinkind.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-11-16T15:01:57+01:00",
-      "link": "https://www.kindaling.de/feste/baby-an-bord-stimme-an/berlin-prenzlauer-berg",
-      "lat": 52.5418,
-      "lng": 13.4408,
-      "imRing": true,
-      "pankow": true,
-      "id": "2026-12-04-baby-an-bord-stimme-an"
-    },
-    {
-      "titel": "Das hässliche Entlein",
-      "datum": "2026-12-04",
-      "zeit": "",
-      "ort": "ATZE Musiktheater",
-      "bezirk": "Wedding",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 5 Jahren",
-      "alterVon": 5,
-      "preis": "",
-      "beschreibung": "Eine Theateraufführung für die ganze Familie.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-04T07:23:41+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/das-haessliche-entlein-das-haessliche-entlein-2/berlin-wedding",
-      "lat": 52.5433,
-      "lng": 13.3516,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-04-das-haessliche-entlein"
-    },
-    {
       "titel": "Den KI-Führerschein machen",
       "datum": "2026-12-04",
       "zeit": "",
@@ -337,9 +158,120 @@
       "id": "2026-12-04-den-ki-fuehrerschein-machen"
     },
     {
-      "titel": "Rotkäppchen & Der Wolf und die 7 Geißlein",
-      "datum": "2026-12-04",
-      "zeit": "",
+      "titel": "Breakfast with Santa",
+      "datum": "2026-12-05",
+      "zeit": "10:00",
+      "ort": "Hard Rock Cafe Berlin",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "kategorien": [
+        "indoor",
+        "fest"
+      ],
+      "alter": "ab 3 Jahren",
+      "alterVon": 3,
+      "preis": "ab 0 €",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-05T15:44:11+01:00",
+      "link": "https://www.kindaling.de/veranstaltungen/berlin",
+      "lat": 52.5031,
+      "lng": 13.3295,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-05-breakfast-with-santa"
+    },
+    {
+      "titel": "Die Weihnachtsbäckerei - Das Musical",
+      "datum": "2026-12-05",
+      "zeit": "10:00",
+      "ort": "Punch L'ne Club",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "ab 32,90 €",
+      "beschreibung": "Das bekannte Weihnachtsmusical für die ganze Familie.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-05T15:44:11+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/die-weihnachtsbaeckerei-das-musical-punch-l-ne-club-berlin/berlin-tiergarten",
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-05-die-weihnachtsbaeckerei-das-musical"
+    },
+    {
+      "titel": "Ich mach dich gesund, sagte der Bär",
+      "datum": "2026-12-05",
+      "zeit": "10:00",
+      "ort": "ATZE Musiktheater",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 3 Jahren",
+      "alterVon": 3,
+      "preis": "ab 9 €",
+      "beschreibung": "Eine Theateraufführung für die ganze Familie nach dem bekannten Kinderbuch.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-05T15:44:11+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/ich-mach-dich-gesund-sagte-der-baer/berlin-wedding",
+      "lat": 52.5433,
+      "lng": 13.3516,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-05-ich-mach-dich-gesund-sagte-der-baer"
+    },
+    {
+      "titel": "Knusper Knusper",
+      "datum": "2026-12-05",
+      "zeit": "10:00",
+      "ort": "Theater der kleinen Form",
+      "bezirk": "Friedrichshain",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 3 Jahren",
+      "alterVon": 3,
+      "preis": "ab 8 €",
+      "beschreibung": "Ein Theaterstück für Kinder ab 3 Jahren.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-05T15:44:11+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/knusper-knusper-theater-der-kleinen-form/berlin-friedrichshain",
+      "lat": 52.5118,
+      "lng": 13.4488,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-05-knusper-knusper"
+    },
+    {
+      "titel": "Veganes Adventsbacken. Ein Heiterer Back-Vormittag",
+      "datum": "2026-12-05",
+      "zeit": "10:00",
+      "ort": "Mansfield Park bei VHS",
+      "bezirk": "Pankow",
+      "kategorien": [
+        "indoor",
+        "workshop"
+      ],
+      "alter": "ab 6 Jahren",
+      "alterVon": 6,
+      "preis": "ab 20,75 €",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-05T15:44:11+01:00",
+      "link": "https://www.kindaling.de/kreatives/veganes-adventsbacken-ein-heiterer-back-vormittag/berlin-weissensee",
+      "imRing": false,
+      "pankow": true,
+      "id": "2026-12-05-veganes-adventsbacken-ein-heiterer-back-"
+    },
+    {
+      "titel": "Fischer un sin Fru & Schneewittchen",
+      "datum": "2026-12-05",
+      "zeit": "14:00",
       "ort": "Monbijou Theater",
       "bezirk": "Mitte",
       "kategorien": [
@@ -349,15 +281,15 @@
       "alter": "ab 4 Jahren",
       "alterVon": 4,
       "preis": "",
-      "beschreibung": "",
+      "beschreibung": "Märchenaufführungen in der Märchenhütte.",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-04T07:23:41+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/rotkaeppchen-der-wolf-und-die-7-geisslein-maerchenhuetten-fuer-kinder-familien/berlin-mitte",
+      "gefunden": "2026-12-05T15:44:11+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/fischer-un-sin-fru-schneewittchen-maerchenhuetten-fuer-kinder-familien/berlin-mitte",
       "lat": 52.5231,
       "lng": 13.3948,
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-04-rotkaeppchen-der-wolf-und-die-7-geisslei"
+      "id": "2026-12-05-fischer-un-sin-fru-schneewittchen"
     },
     {
       "titel": "Koso Filmfestival",
@@ -379,6 +311,26 @@
       "imRing": true,
       "pankow": false,
       "id": "2026-12-05-koso-filmfestival"
+    },
+    {
+      "titel": "Manegenzauber im Winter: Nebel & Glow | Show 1",
+      "datum": "2026-12-05",
+      "zeit": "",
+      "ort": "Zirkus CABUWAZI",
+      "bezirk": "Kreuzberg",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "für alle",
+      "preis": "ab 6 €",
+      "beschreibung": "Eine winterliche Zirkusshow für die ganze Familie.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-05T15:44:11+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/manegenzauber-im-winter-nebel-glow-show-1-cabuwazi-tempelhof/berlin-kreuzberg",
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-05-manegenzauber-im-winter-nebel-glow-show-"
     },
     {
       "titel": "Maschen hacken im Technikmuseum",
@@ -424,6 +376,53 @@
       "imRing": true,
       "pankow": false,
       "id": "2026-12-05-moabiter-wintermarkt"
+    },
+    {
+      "titel": "Weihnachten mit Bibi & Tina",
+      "datum": "2026-12-05",
+      "zeit": "",
+      "ort": "Theater des Westens",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "kategorien": [
+        "indoor",
+        "theater",
+        "musik"
+      ],
+      "alter": "ab 3 Jahren",
+      "alterVon": 3,
+      "preis": "ab 15 €",
+      "beschreibung": "Weihnachtliche Show mit Bibi & Tina.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-05T15:44:11+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/weihnachten-mit-bibi-tina-theater-des-westens/berlin-charlottenburg",
+      "lat": 52.5059,
+      "lng": 13.329,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-05-weihnachten-mit-bibi-tina"
+    },
+    {
+      "titel": "Wer Wie Was Weihnachten?",
+      "datum": "2026-12-05",
+      "zeit": "",
+      "ort": "SCHAUBUDE BERLIN",
+      "bezirk": "Prenzlauer Berg",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "ab 5 €",
+      "beschreibung": "Weihnachtliches Theaterprogramm.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-05T15:44:11+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/wer-wie-was-weihnachten-schaubude-berlin/berlin-prenzlauer-berg",
+      "lat": 52.5409,
+      "lng": 13.4391,
+      "imRing": true,
+      "pankow": true,
+      "id": "2026-12-05-wer-wie-was-weihnachten"
     },
     {
       "alter": "Familien",

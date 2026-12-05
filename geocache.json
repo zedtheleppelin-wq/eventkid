@@ -39,11 +39,19 @@
   52.4611,
   13.549
  ],
+ "astrid-lindgren-bühne|treptow-köpenick": [
+  52.4611,
+  13.549
+ ],
  "atze musiktheater, berlin wedding|mitte": [
   52.5433,
   13.3516
  ],
  "atze musiktheater, berlin wedding|wedding": [
+  52.5433,
+  13.3516
+ ],
+ "atze musiktheater|mitte": [
   52.5433,
   13.3516
  ],
@@ -161,6 +169,10 @@
   52.5186,
   13.3414
  ],
+ "hard rock cafe berlin|charlottenburg-wilmersdorf": [
+  52.5031,
+  13.3295
+ ],
  "hexenberg ensemble, berlin mitte|mitte": null,
  "hops und hopsi kinderprogramm|marzahn": null,
  "hops und hopsi kinderprogramm|spandau": null,
@@ -173,6 +185,7 @@
   52.4839,
   13.4226
  ],
+ "kabarett theater die wühlmäuse|charlottenburg-wilmersdorf": null,
  "karls erlebnis-dorf, wustermark|wustermark": null,
  "kegs gmbh|weißensee": null,
  "kindergesundheitshaus|neukölln": [
@@ -191,6 +204,7 @@
   13.375
  ],
  "kleine lotte kinderkonzerthaus, berlin pankow|pankow": null,
+ "kosminis.preloved|charlottenburg-wilmersdorf": null,
  "kreuzberg|kreuzberg": [
   52.4861,
   13.386
@@ -212,6 +226,7 @@
  "laura la risa|kreuzberg": null,
  "lohmühleninsel, flutgraben|kreuzberg": null,
  "lohmühleninsel, flutgraben|treptow-köpenick": null,
+ "mansfield park bei vhs|pankow": null,
  "markusplatz, steglitz|steglitz": [
   52.4492,
   13.3422
@@ -312,8 +327,14 @@
   52.5098,
   13.3756
  ],
+ "potsdamer platz|tiergarten": [
+  52.5098,
+  13.3756
+ ],
  "punch l'ne club, berlin tiergarten|mitte": null,
  "punch l'ne club, berlin tiergarten|tiergarten": null,
+ "punch l'ne club|mitte": null,
+ "punch l-ne club|tiergarten": null,
  "raquel|charlottenburg": null,
  "reinickendorf|reinickendorf": [
   52.5712,
@@ -343,7 +364,12 @@
   13.3194
  ],
  "spreepark art space|treptow-köpenick": null,
+ "sprung.raum tempelhof gmbh|marienfelde": null,
  "späth’sche baumschulen, berlin baumschulenweg|treptow-köpenick": [
+  52.4523,
+  13.4731
+ ],
+ "späth’sche baumschulen|treptow-köpenick": [
   52.4523,
   13.4731
  ],
@@ -415,6 +441,10 @@
   52.5118,
   13.4488
  ],
+ "theater der kleinen form|friedrichshain-kreuzberg": [
+  52.5118,
+  13.4488
+ ],
  "theater des westens, berlin charlottenburg|charlottenburg": [
   52.5059,
   13.329
@@ -468,6 +498,10 @@
  ],
  "zirkus cabuwazi, berlin hohenschönhausen|lichtenberg": null,
  "zirkus cabuwazi, berlin kreuzberg|kreuzberg": null,
+ "zirkus cabuwazi|friedrichshain-kreuzberg": [
+  52.404,
+  13.5327
+ ],
  "zirkus cabuwazi|kreuzberg": [
   52.404,
   13.5327
