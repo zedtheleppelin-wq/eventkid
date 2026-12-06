@@ -51,6 +51,10 @@
   52.5433,
   13.3516
  ],
+ "atze musiktheater, wedding|wedding": [
+  52.5433,
+  13.3516
+ ],
  "atze musiktheater|mitte": [
   52.5433,
   13.3516
@@ -63,9 +67,21 @@
   52.5433,
   13.3516
  ],
+ "berlin dahlem|steglitz-zehlendorf": [
+  52.4529,
+  13.2907
+ ],
  "berlin friedrichshain|friedrichshain": [
   52.5104,
   13.4349
+ ],
+ "berlin kreuzberg|kreuzberg": [
+  52.5022,
+  13.3951
+ ],
+ "berlin köpenick|treptow-köpenick": [
+  52.4584,
+  13.5815
  ],
  "berlin oberschöneweide|treptow-köpenick": [
   52.4676,
@@ -92,6 +108,10 @@
   52.4972,
   13.3759
  ],
+ "druckgraphik atelier|wedding": [
+  52.5349,
+  13.433
+ ],
  "erlebnismuseum samurai|mitte": null,
  "feld theater für junges publikum, berlin schöneberg|schöneberg": null,
  "feld theater für junges publikum|tempelhof-schöneberg": null,
@@ -100,6 +120,10 @@
   13.5451
  ],
  "fez-berlin, berlin oberschöneweide|treptow-köpenick": [
+  52.4614,
+  13.5491
+ ],
+ "fez-berlin|köpenick": [
   52.4614,
   13.5491
  ],
@@ -176,6 +200,10 @@
  "hexenberg ensemble, berlin mitte|mitte": null,
  "hops und hopsi kinderprogramm|marzahn": null,
  "hops und hopsi kinderprogramm|spandau": null,
+ "horst-dohm-eisstadion|wilmersdorf": [
+  52.4842,
+  13.3007
+ ],
  "jugendkunstschule atrium|wittenau": null,
  "junges tanzhaus berlin, berlin neukölln|neukölln": [
   52.4839,
@@ -204,6 +232,7 @@
   13.375
  ],
  "kleine lotte kinderkonzerthaus, berlin pankow|pankow": null,
+ "kleine lotte kinderkonzerthaus, pankow|pankow": null,
  "kosminis.preloved|charlottenburg-wilmersdorf": null,
  "kreuzberg|kreuzberg": [
   52.4861,
@@ -224,8 +253,11 @@
  "labsaal, berlin waidmannslust|reinickendorf": null,
  "labsaal, waidmannslust|reinickendorf": null,
  "laura la risa|kreuzberg": null,
+ "lingulino - kindertheater unterwegs|charlottenburg": null,
+ "lingulino, charlottenburg|charlottenburg-wilmersdorf": null,
  "lohmühleninsel, flutgraben|kreuzberg": null,
  "lohmühleninsel, flutgraben|treptow-köpenick": null,
+ "mansfield park bei vhs, lichtenrade|tempelhof-schöneberg": null,
  "mansfield park bei vhs|pankow": null,
  "markusplatz, steglitz|steglitz": [
   52.4492,
@@ -481,6 +513,10 @@
   13.2582
  ],
  "waterland gmbh|reinickendorf": null,
+ "wintergarten berlin, tiergarten|mitte": [
+  52.5022,
+  13.3646
+ ],
  "wintergarten berlin|tiergarten": [
   52.5022,
   13.3646
@@ -498,6 +534,7 @@
  ],
  "zirkus cabuwazi, berlin hohenschönhausen|lichtenberg": null,
  "zirkus cabuwazi, berlin kreuzberg|kreuzberg": null,
+ "zirkus cabuwazi, kreuzberg|kreuzberg": null,
  "zirkus cabuwazi|friedrichshain-kreuzberg": [
   52.404,
   13.5327
