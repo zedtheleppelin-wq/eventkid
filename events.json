@@ -1,6 +1,6 @@
 {
   "status": {
-    "letzteSuche": "2026-12-06T15:43:31+01:00",
+    "letzteSuche": "2026-12-08T18:13:42+01:00",
     "horizontTage": 28
   },
   "events": [
@@ -116,333 +116,94 @@
       "id": "2026-11-28-besuch-vom-weihnachtsmann-bei-karls-in-e"
     },
     {
-      "titel": "Coca-Cola Weihnachtstrucks",
-      "datum": "2026-12-01",
-      "zeit": "",
-      "ort": "Berlin",
-      "bezirk": "stadtweit",
-      "kategorien": [
-        "outdoor",
-        "fest"
-      ],
-      "alter": "",
-      "preis": "",
-      "beschreibung": "Die Coca-Cola Weihnachtstrucks machen Station in Berlin.",
-      "quelle": "berlin.de",
-      "gefunden": "2026-11-26T16:50:28+01:00",
-      "bis": "2026-12-06",
-      "link": "https://www.berlin.de/events/4682321-2229501-coca-cola-weihnachtstrucks.html",
-      "imRing": true,
-      "pankow": true,
-      "id": "2026-12-01-coca-cola-weihnachtstrucks"
-    },
-    {
-      "titel": "Den KI-Führerschein machen",
-      "datum": "2026-12-04",
-      "zeit": "",
-      "ort": "Tomorrow Minds Lab",
-      "bezirk": "stadtweit",
+      "titel": "Wer Wie Was Weihnachten?",
+      "datum": "2026-12-08",
+      "zeit": "10:00–19:00",
+      "ort": "SCHAUBUDE BERLIN",
+      "bezirk": "Prenzlauer Berg",
       "kategorien": [
         "indoor",
-        "workshop"
+        "theater"
       ],
-      "alter": "",
-      "preis": "",
-      "beschreibung": "Kinder und Jugendliche entwickeln eigene Games, Apps und 3D-Modelle.",
-      "quelle": "berlin.de",
-      "gefunden": "2026-11-28T15:34:32+01:00",
-      "bis": "2026-12-06",
-      "link": "https://www.berlin.de/kultur-und-tickets/tipps/kinder/10780127-2186128-den-kifuehrerschein-machen.html",
-      "imRing": true,
-      "pankow": true,
-      "id": "2026-12-04-den-ki-fuehrerschein-machen"
-    },
-    {
-      "titel": "Christmas Swing Familienkonzert",
-      "datum": "2026-12-06",
-      "zeit": "10:00",
-      "ort": "Kleine Lotte Kinderkonzerthaus, Pankow",
-      "bezirk": "Pankow",
-      "kategorien": [
-        "musik",
-        "indoor"
-      ],
-      "alter": "ab 0 Jahren",
-      "alterVon": 0,
-      "preis": "ab 24 €",
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "ab 5 €",
       "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-06T15:43:31+01:00",
+      "gefunden": "2026-12-08T18:13:42+01:00",
       "link": "https://www.kindaling.de/veranstaltungen/berlin",
-      "imRing": false,
+      "lat": 52.5409,
+      "lng": 13.4391,
+      "imRing": true,
       "pankow": true,
-      "id": "2026-12-06-christmas-swing-familienkonzert"
+      "id": "2026-12-08-wer-wie-was-weihnachten"
     },
     {
-      "titel": "Ich mach dich gesund, sagte der Bär",
-      "datum": "2026-12-06",
-      "zeit": "10:00",
-      "ort": "ATZE Musiktheater, Wedding",
-      "bezirk": "Wedding",
+      "titel": "\"Knusper, Knusper\" mit dem Theater Malinka",
+      "datum": "2026-12-08",
+      "zeit": "",
+      "ort": "Fido - Die Bühne im Bergmannkiez",
+      "bezirk": "Kreuzberg",
       "kategorien": [
-        "theater",
-        "indoor"
+        "indoor",
+        "theater"
       ],
       "alter": "ab 3 Jahren",
       "alterVon": 3,
-      "preis": "ab 9 €",
-      "beschreibung": "Theaterstück für die ganze Familie nach dem bekannten Kinderbuch.",
+      "preis": "unbekannt",
+      "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-06T15:43:31+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/ich-mach-dich-gesund-sagte-der-baer/berlin-wedding",
-      "lat": 52.5433,
-      "lng": 13.3516,
+      "gefunden": "2026-12-08T18:13:42+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/knusper-knusper-mit-dem-theater-malinka/berlin-kreuzberg",
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-06-ich-mach-dich-gesund-sagte-der-baer"
+      "id": "2026-12-08-knusper-knusper-mit-dem-theater-malinka"
     },
     {
       "titel": "Lotta zieht um",
-      "datum": "2026-12-06",
-      "zeit": "10:00",
-      "ort": "ATZE Musiktheater, Wedding",
+      "datum": "2026-12-08",
+      "zeit": "",
+      "ort": "ATZE Musiktheater",
       "bezirk": "Wedding",
       "kategorien": [
-        "theater",
-        "indoor"
+        "indoor",
+        "theater"
       ],
       "alter": "ab 4 Jahren",
       "alterVon": 4,
-      "preis": "",
-      "beschreibung": "",
+      "preis": "unbekannt",
+      "beschreibung": "Theaterstück für die ganze Familie.",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-06T15:43:31+01:00",
-      "link": "https://www.kindaling.de/veranstaltungen/berlin",
+      "gefunden": "2026-12-08T18:13:42+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/lotta-zieht-um-berlin-wedding/berlin-wedding",
       "lat": 52.5433,
       "lng": 13.3516,
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-06-lotta-zieht-um"
+      "id": "2026-12-08-lotta-zieht-um"
     },
     {
-      "titel": "Manegenzauber im Winter: Nebel & Glow | Show 1",
-      "datum": "2026-12-06",
-      "zeit": "10:00",
-      "ort": "Zirkus CABUWAZI, Kreuzberg",
-      "bezirk": "Kreuzberg",
-      "kategorien": [
-        "theater",
-        "indoor"
-      ],
-      "alter": "",
-      "preis": "ab 6 €",
-      "beschreibung": "Winterliche Zirkusshow für die ganze Familie.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-06T15:43:31+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/manegenzauber-im-winter-nebel-glow-show-1-cabuwazi-tempelhof/berlin-kreuzberg",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-06-manegenzauber-im-winter-nebel-glow-show-"
-    },
-    {
-      "titel": "Wildstrings: Wilde Weihnacht - Nikolaus rockt!",
-      "datum": "2026-12-06",
-      "zeit": "10:00",
-      "ort": "Berlin Kreuzberg",
-      "bezirk": "Kreuzberg",
-      "kategorien": [
-        "musik",
-        "indoor"
-      ],
-      "alter": "ab 0 Jahren",
-      "alterVon": 0,
-      "preis": "ab 8,50 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-06T15:43:31+01:00",
-      "link": "https://www.kindaling.de/kinderkonzerte/wildstrings-wilde-weihnacht-nikolaus-rockt/berlin-kreuzberg",
-      "lat": 52.5022,
-      "lng": 13.3951,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-06-wildstrings-wilde-weihnacht-nikolaus-roc"
-    },
-    {
-      "titel": "Zimt & Zauber: Die verhexte Mozartkugel",
-      "datum": "2026-12-06",
-      "zeit": "10:00",
-      "ort": "Wintergarten Berlin, Tiergarten",
-      "bezirk": "Mitte",
-      "kategorien": [
-        "theater",
-        "indoor"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "ab 29 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-06T15:43:31+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/zimt-zauber-die-verhexte-mozartkugel/berlin-tiergarten",
-      "lat": 52.5022,
-      "lng": 13.3646,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-06-zimt-zauber-die-verhexte-mozartkugel"
-    },
-    {
-      "alter": "Familien",
-      "beschreibung": "Zweiter Advent: Kunsthandwerk, Leckereien und Nikolausstimmung im Kiez.",
-      "bezirk": "Prenzlauer Berg",
-      "datum": "2026-12-06",
-      "gefunden": "2026-11-14T08:25:00+01:00",
-      "imRing": true,
-      "kategorien": [
-        "outdoor",
-        "fest"
-      ],
-      "lat": 52.5363,
-      "link": "https://www.visitberlin.de/de/adventsoekomarkt-kollwitzplatz-berlin",
-      "lng": 13.4175,
-      "ort": "Kollwitzplatz",
-      "pankow": true,
-      "preis": "Eintritt frei",
-      "quelle": "visitberlin.de",
-      "titel": "Öko-Adventsmarkt am Kollwitzplatz",
-      "zeit": "12:00–19:00",
-      "id": "2026-12-06-adventsmarkt-kollwitzplatz"
-    },
-    {
-      "titel": "Großes Weihnachtsfest auf der Alten Fasanerie",
-      "datum": "2026-12-06",
-      "zeit": "13:00",
-      "ort": "Alte Fasanerie Lübars",
-      "bezirk": "Waidmannslust",
-      "kategorien": [
-        "fest"
-      ],
-      "alter": "ab 0 Jahren",
-      "alterVon": 0,
-      "preis": "",
-      "beschreibung": "Weihnachtsfest für die ganze Familie.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-11-26T16:50:28+01:00",
-      "link": "https://www.kindaling.de/feste/grosses-weihnachtsfest-auf-der-alten-fasanerie/berlin-waidmannslust",
-      "lat": 52.6072,
-      "lng": 13.3635,
-      "imRing": false,
-      "pankow": true,
-      "id": "2026-12-06-grosses-weihnachtsfest-auf-der-alten-fas"
-    },
-    {
-      "titel": "Adventsbasar - Bazar de Adviento",
-      "datum": "2026-12-06",
-      "zeit": "14:00 Uhr",
-      "ort": "Laura la Risa",
-      "bezirk": "Kreuzberg",
-      "kategorien": [
-        "indoor",
-        "fest"
-      ],
-      "alter": "ab 0 Jahren",
-      "alterVon": 0,
-      "preis": "ab 0 €",
-      "beschreibung": "Adventsbasar für die ganze Familie.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-11-16T15:01:57+01:00",
-      "link": "https://www.kindaling.de/feste/adventsbasar-bazar-de-adviento/berlin-kreuzberg",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-06-adventsbasar-bazar-de-adviento"
-    },
-    {
-      "titel": "Die Drei Spatzen",
-      "datum": "2026-12-06",
+      "titel": "SPOOKY Charlottenburg",
+      "datum": "2026-12-08",
       "zeit": "",
-      "ort": "LINGULINO - Kindertheater unterwegs",
-      "bezirk": "Charlottenburg",
+      "ort": "Friedrichstadt-Palast Berlin",
+      "bezirk": "Mitte",
       "kategorien": [
         "indoor",
         "theater"
       ],
-      "alter": "ab 3 Jahren",
-      "alterVon": 3,
-      "preis": "ab 8 €",
-      "beschreibung": "Kindertheateraufführung für Kinder ab 3 Jahren.",
+      "alter": "ab 5 Jahren",
+      "alterVon": 5,
+      "preis": "ab 9,80 €",
+      "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-06T15:43:31+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/die-drei-spatzen-charlottchen/berlin-charlottenburg",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-06-die-drei-spatzen"
-    },
-    {
-      "alter": "3–11 Jahre",
-      "beschreibung": "Kleines Figurentheater mit Zirkusgeschichte für Kita- und Grundschulkinder.",
-      "bezirk": "Mitte",
-      "datum": "2026-12-06",
-      "gefunden": "2026-11-14T08:25:00+01:00",
-      "imRing": true,
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin?page=39",
-      "ort": "Theater Coq au Vin",
-      "pankow": false,
-      "preis": "ab 12 €",
-      "quelle": "kindaling.de",
-      "titel": "Die geheimnisvolle Truhe und die Zirkusmaus",
-      "zeit": "",
-      "id": "2026-12-06-zirkusmaus-coq-au-vin",
-      "alterVon": 3,
-      "alterBis": 11
-    },
-    {
-      "titel": "Inklusiver Workshop im Futurium",
-      "datum": "2026-12-06",
-      "zeit": "",
-      "ort": "Futurium",
-      "bezirk": "Mitte",
-      "kategorien": [
-        "indoor",
-        "workshop",
-        "museum"
-      ],
-      "alter": "",
-      "preis": "",
-      "beschreibung": "Kinder mit und ohne Behinderungen beschäftigen sich mit der Zukunft der Landwirtschaft.",
-      "quelle": "berlin.de",
-      "gefunden": "2026-11-27T16:38:53+01:00",
-      "link": "https://www.berlin.de/kultur-und-tickets/tipps/kinder/inklusiv/10477201-10241461-inklusiver-workshop-im-futurium.html",
+      "gefunden": "2026-12-08T18:13:42+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/spooky-charlottenburg/berlin-mitte",
       "lat": 52.5239,
-      "lng": 13.3743,
+      "lng": 13.3889,
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-06-inklusiver-workshop-im-futurium"
-    },
-    {
-      "titel": "Wusel im Advent – Theater Katinchen",
-      "datum": "2026-12-06",
-      "zeit": "",
-      "ort": "Zimmer 16",
-      "bezirk": "Pankow",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 3 Jahren",
-      "alterVon": 3,
-      "preis": "ab 5 €",
-      "beschreibung": "Weihnachtliches Theaterstück für Kinder ab 3 Jahren.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-06T15:43:31+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/wusel-im-advent-theater-katinchen/berlin-pankow",
-      "lat": 52.5655,
-      "lng": 13.4014,
-      "imRing": false,
-      "pankow": true,
-      "id": "2026-12-06-wusel-im-advent-theater-katinchen"
+      "id": "2026-12-08-spooky-charlottenburg"
     },
     {
       "titel": "Baby an Bord – Stimme an!",
@@ -516,6 +277,26 @@
       "id": "2026-12-12-hoer-mal-wir-machen-ein-hoerspiel"
     },
     {
+      "titel": "Weihnachtsmarkt der Lebenshilfe",
+      "datum": "2026-12-12",
+      "zeit": "",
+      "ort": "Haus und Garten der Lebenshilfe",
+      "bezirk": "stadtweit",
+      "kategorien": [
+        "outdoor",
+        "fest"
+      ],
+      "alter": "",
+      "preis": "",
+      "beschreibung": "Stimmungsvoller Weihnachtsmarkt für Familien mit Kunsthandwerk, Köstlichkeiten und Weihnachtsmusik.",
+      "quelle": "berlin.de",
+      "gefunden": "2026-12-08T18:13:42+01:00",
+      "link": "https://www.berlin.de/kultur-und-tickets/tipps/kinder/inklusiv/10804289-10241461-weihnachtsmarkt-der-lebenshilfe.html",
+      "imRing": true,
+      "pankow": true,
+      "id": "2026-12-12-weihnachtsmarkt-der-lebenshilfe"
+    },
+    {
       "alter": "3–11 Jahre",
       "beschreibung": "Töpfe, Löffel und Kochlöffel werden zu Zirkusartisten.",
       "bezirk": "Mitte",
@@ -536,6 +317,26 @@
       "id": "2026-12-13-kuechenzirkus-coq-au-vin",
       "alterVon": 3,
       "alterBis": 11
+    },
+    {
+      "titel": "Geminiden-Sternschnuppennacht",
+      "datum": "2026-12-13",
+      "zeit": "",
+      "ort": "Berlin",
+      "bezirk": "stadtweit",
+      "kategorien": [
+        "outdoor",
+        "natur"
+      ],
+      "alter": "",
+      "preis": "",
+      "beschreibung": "Beobachtung des beeindruckenden Naturschauspiels der Geminiden am Nachthimmel.",
+      "quelle": "berlin.de",
+      "gefunden": "2026-12-08T18:13:42+01:00",
+      "link": "https://www.berlin.de/events/10056466-2229501-geminidensternschnuppen-2025.html",
+      "imRing": true,
+      "pankow": true,
+      "id": "2026-12-13-geminiden-sternschnuppennacht"
     },
     {
       "titel": "Baby an Bord – Stimme an!",
@@ -581,6 +382,51 @@
       "imRing": true,
       "pankow": false,
       "id": "2026-12-18-weihnachtslieder-singen-im-horst-dohm-ei"
+    },
+    {
+      "titel": "Kunstsonntag für Familien: Der ganz entspannte Weihnachtsdruck",
+      "datum": "2026-12-20",
+      "zeit": "11:00–14:00",
+      "ort": "Berlinische Galerie",
+      "bezirk": "Kreuzberg",
+      "kategorien": [
+        "indoor",
+        "kunst",
+        "workshop"
+      ],
+      "alter": "",
+      "preis": "",
+      "beschreibung": "Kreatives Angebot für Familien am vierten Advent.",
+      "quelle": "berlin.de",
+      "gefunden": "2026-12-08T18:13:42+01:00",
+      "link": "https://www.berlin.de/kultur-und-tickets/tipps/kinder/9332769-2186128-kunstsonntag-fuer-familien-der-ganz-ents.html",
+      "lat": 52.5039,
+      "lng": 13.3982,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-20-kunstsonntag-fuer-familien-der-ganz-ents"
+    },
+    {
+      "titel": "Inklusiver Workshop im Futurium",
+      "datum": "2026-12-20",
+      "zeit": "",
+      "ort": "Futurium",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "workshop"
+      ],
+      "alter": "",
+      "preis": "",
+      "beschreibung": "Workshop für Kinder mit und ohne Behinderungen über die Fähigkeiten von Menschen und Maschinen.",
+      "quelle": "berlin.de",
+      "gefunden": "2026-12-08T18:13:42+01:00",
+      "link": "https://www.berlin.de/kultur-und-tickets/tipps/kinder/inklusiv/10710464-10241461-inklusiver-workshop-im-futurium.html",
+      "lat": 52.5239,
+      "lng": 13.3743,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-20-inklusiver-workshop-im-futurium"
     },
     {
       "titel": "Kerzengießen im Druckgraphik Atelier",

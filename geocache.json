@@ -91,6 +91,12 @@
   52.5492,
   13.4156
  ],
+ "berliner kindertheater e. v.|märkisches viertel": null,
+ "berliner kindertheater e. v.|reinickendorf": null,
+ "berlinische galerie|kreuzberg": [
+  52.5039,
+  13.3982
+ ],
  "biergarten jockel, berlin kreuzberg|friedrichshain kreuzberg": [
   52.4917,
   13.439
@@ -192,6 +198,10 @@
  "grips theater|tiergarten": [
   52.5186,
   13.3414
+ ],
+ "gärten der welt|marzahn-hellersdorf": [
+  52.5373,
+  13.5749
  ],
  "hard rock cafe berlin|charlottenburg-wilmersdorf": [
   52.5031,
@@ -299,6 +309,7 @@
   52.493,
   13.4076
  ],
+ "nachbarschaftszentrum in der ufafabrik|tempelhof-schöneberg": null,
  "natur park südgelände|schöneberg": [
   52.4591,
   13.3565
@@ -498,6 +509,10 @@
  "theater jaro gbr|charlottenburg-wilmersdorf": null,
  "theater jaro gbr|wilmersdorf": null,
  "tomorrow minds lab|berlin": null,
+ "ufafabrik|tempelhof-schöneberg": [
+  52.4541,
+  13.3821
+ ],
  "ufer des flutgrabens|kreuzberg": null,
  "ufer des flutgrabens|treptow-köpenick": null,
  "vierfelderhof|gatow": [
@@ -536,6 +551,10 @@
  "zirkus cabuwazi, berlin kreuzberg|kreuzberg": null,
  "zirkus cabuwazi, kreuzberg|kreuzberg": null,
  "zirkus cabuwazi|friedrichshain-kreuzberg": [
+  52.404,
+  13.5327
+ ],
+ "zirkus cabuwazi|hohenschönhausen": [
   52.404,
   13.5327
  ],
