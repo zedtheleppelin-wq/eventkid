@@ -1,6 +1,6 @@
 {
   "status": {
-    "letzteSuche": "2026-12-08T18:13:42+01:00",
+    "letzteSuche": "2026-12-09T20:28:44+01:00",
     "horizontTage": 28
   },
   "events": [
@@ -116,76 +116,30 @@
       "id": "2026-11-28-besuch-vom-weihnachtsmann-bei-karls-in-e"
     },
     {
-      "titel": "Wer Wie Was Weihnachten?",
-      "datum": "2026-12-08",
-      "zeit": "10:00–19:00",
-      "ort": "SCHAUBUDE BERLIN",
-      "bezirk": "Prenzlauer Berg",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "ab 5 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-08T18:13:42+01:00",
-      "link": "https://www.kindaling.de/veranstaltungen/berlin",
-      "lat": 52.5409,
-      "lng": 13.4391,
-      "imRing": true,
-      "pankow": true,
-      "id": "2026-12-08-wer-wie-was-weihnachten"
-    },
-    {
-      "titel": "\"Knusper, Knusper\" mit dem Theater Malinka",
-      "datum": "2026-12-08",
-      "zeit": "",
-      "ort": "Fido - Die Bühne im Bergmannkiez",
-      "bezirk": "Kreuzberg",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 3 Jahren",
-      "alterVon": 3,
-      "preis": "unbekannt",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-08T18:13:42+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/knusper-knusper-mit-dem-theater-malinka/berlin-kreuzberg",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-08-knusper-knusper-mit-dem-theater-malinka"
-    },
-    {
-      "titel": "Lotta zieht um",
-      "datum": "2026-12-08",
-      "zeit": "",
-      "ort": "ATZE Musiktheater",
+      "titel": "\"Die Nährstoffgeschichte\" – Gemüsiales Kindertheater",
+      "datum": "2026-12-09",
+      "zeit": "unbekannt",
+      "ort": "Kinderbühne im Prime Time Theater, Berlin Wedding",
       "bezirk": "Wedding",
       "kategorien": [
         "indoor",
         "theater"
       ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "unbekannt",
-      "beschreibung": "Theaterstück für die ganze Familie.",
+      "alter": "ab 5 Jahren",
+      "alterVon": 5,
+      "preis": "ab 7 €",
+      "beschreibung": "Ein unterhaltsames Theaterstück rund um das Thema Ernährung.",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-08T18:13:42+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/lotta-zieht-um-berlin-wedding/berlin-wedding",
-      "lat": 52.5433,
-      "lng": 13.3516,
+      "gefunden": "2026-12-09T20:28:44+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/die-naehrstoffgeschichte-gemuesiales-kindertheater/berlin-wedding",
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-08-lotta-zieht-um"
+      "id": "2026-12-09-die-naehrstoffgeschichte-gemuesiales-kin"
     },
     {
       "titel": "SPOOKY Charlottenburg",
-      "datum": "2026-12-08",
-      "zeit": "",
+      "datum": "2026-12-09",
+      "zeit": "unbekannt",
       "ort": "Friedrichstadt-Palast Berlin",
       "bezirk": "Mitte",
       "kategorien": [
@@ -197,13 +151,103 @@
       "preis": "ab 9,80 €",
       "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-08T18:13:42+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/spooky-charlottenburg/berlin-mitte",
+      "gefunden": "2026-12-09T20:28:44+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
       "lat": 52.5239,
       "lng": 13.3889,
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-08-spooky-charlottenburg"
+      "id": "2026-12-09-spooky-charlottenburg"
+    },
+    {
+      "titel": "Der gestiefelte Kater & Hase und Igel",
+      "datum": "2026-12-09",
+      "zeit": "",
+      "ort": "Monbijou Theater",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "unbekannt",
+      "beschreibung": "Märchenaufführungen in der Märchenhütte.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-09T20:28:44+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/der-gestiefelte-kater-hase-und-igel-maerchenhuetten-fuer-kinder-familien/berlin-mitte",
+      "lat": 52.5231,
+      "lng": 13.3948,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-09-der-gestiefelte-kater-hase-und-igel"
+    },
+    {
+      "titel": "Knusper, Knusper mit dem Theater Malinka",
+      "datum": "2026-12-09",
+      "zeit": "",
+      "ort": "Fido - Die Bühne im Bergmannkiez",
+      "bezirk": "Kreuzberg",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 3 Jahren",
+      "alterVon": 3,
+      "preis": "unbekannt",
+      "beschreibung": "Ein Theaterstück für Kinder und Familien im Bergmannkiez.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-09T20:28:44+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/knusper-knusper-mit-dem-theater-malinka/berlin-kreuzberg",
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-09-knusper-knusper-mit-dem-theater-malinka"
+    },
+    {
+      "titel": "Lotta zieht um",
+      "datum": "2026-12-09",
+      "zeit": "",
+      "ort": "ATZE Musiktheater",
+      "bezirk": "Wedding",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "unbekannt",
+      "beschreibung": "Theateraufführung für die ganze Familie nach Astrid Lindgren.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-09T20:28:44+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/lotta-zieht-um-berlin-wedding/berlin-wedding",
+      "lat": 52.5433,
+      "lng": 13.3516,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-09-lotta-zieht-um"
+    },
+    {
+      "titel": "Hans im Glück",
+      "datum": "2026-12-10",
+      "zeit": "",
+      "ort": "ATZE Musiktheater",
+      "bezirk": "Wedding",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 6 Jahren",
+      "alterVon": 6,
+      "preis": "unbekannt",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-09T20:28:44+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/hans-im-glueck-atze-musiktheater/berlin-wedding",
+      "lat": 52.5433,
+      "lng": 13.3516,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-10-hans-im-glueck"
     },
     {
       "titel": "Baby an Bord – Stimme an!",
