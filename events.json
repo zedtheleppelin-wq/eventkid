@@ -1,6 +1,6 @@
 {
   "status": {
-    "letzteSuche": "2026-12-09T20:28:44+01:00",
+    "letzteSuche": "2026-12-10T22:26:09+01:00",
     "horizontTage": 28
   },
   "events": [
@@ -117,8 +117,8 @@
     },
     {
       "titel": "\"Die Nährstoffgeschichte\" – Gemüsiales Kindertheater",
-      "datum": "2026-12-09",
-      "zeit": "unbekannt",
+      "datum": "2026-12-10",
+      "zeit": "",
       "ort": "Kinderbühne im Prime Time Theater, Berlin Wedding",
       "bezirk": "Wedding",
       "kategorien": [
@@ -128,103 +128,58 @@
       "alter": "ab 5 Jahren",
       "alterVon": 5,
       "preis": "ab 7 €",
-      "beschreibung": "Ein unterhaltsames Theaterstück rund um das Thema Ernährung.",
+      "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-09T20:28:44+01:00",
+      "gefunden": "2026-12-10T22:26:09+01:00",
       "link": "https://www.kindaling.de/kindertheater-shows/die-naehrstoffgeschichte-gemuesiales-kindertheater/berlin-wedding",
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-09-die-naehrstoffgeschichte-gemuesiales-kin"
+      "id": "2026-12-10-die-naehrstoffgeschichte-gemuesiales-kin"
     },
     {
-      "titel": "SPOOKY Charlottenburg",
-      "datum": "2026-12-09",
-      "zeit": "unbekannt",
-      "ort": "Friedrichstadt-Palast Berlin",
-      "bezirk": "Mitte",
+      "titel": "Das Mädchen und die Finsternis",
+      "datum": "2026-12-10",
+      "zeit": "",
+      "ort": "SCHAUBUDE BERLIN, Berlin Prenzlauer Berg",
+      "bezirk": "Prenzlauer Berg",
       "kategorien": [
         "indoor",
         "theater"
       ],
-      "alter": "ab 5 Jahren",
-      "alterVon": 5,
-      "preis": "ab 9,80 €",
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "ab 5 €",
       "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-09T20:28:44+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
-      "lat": 52.5239,
-      "lng": 13.3889,
+      "gefunden": "2026-12-10T22:26:09+01:00",
+      "link": "https://www.kindaling.de/veranstaltungen/berlin",
+      "lat": 52.5409,
+      "lng": 13.4391,
       "imRing": true,
-      "pankow": false,
-      "id": "2026-12-09-spooky-charlottenburg"
+      "pankow": true,
+      "id": "2026-12-10-das-maedchen-und-die-finsternis"
     },
     {
-      "titel": "Der gestiefelte Kater & Hase und Igel",
-      "datum": "2026-12-09",
+      "titel": "Eltern-Kind-Treff",
+      "datum": "2026-12-10",
       "zeit": "",
-      "ort": "Monbijou Theater",
-      "bezirk": "Mitte",
+      "ort": "Stadtbibliothek Pankow, Berlin Prenzlauer Berg",
+      "bezirk": "Prenzlauer Berg",
       "kategorien": [
-        "indoor",
-        "theater"
+        "indoor"
       ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "unbekannt",
-      "beschreibung": "Märchenaufführungen in der Märchenhütte.",
+      "alter": "ab 0 Jahren",
+      "alterVon": 0,
+      "preis": "",
+      "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-09T20:28:44+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/der-gestiefelte-kater-hase-und-igel-maerchenhuetten-fuer-kinder-familien/berlin-mitte",
-      "lat": 52.5231,
-      "lng": 13.3948,
+      "gefunden": "2026-12-10T22:26:09+01:00",
+      "link": "https://www.kindaling.de/eltern-treff/eltern-kind-treff-bettine-von-arnim-bibliothek/berlin-prenzlauer-berg",
+      "lat": 52.5418,
+      "lng": 13.4408,
       "imRing": true,
-      "pankow": false,
-      "id": "2026-12-09-der-gestiefelte-kater-hase-und-igel"
-    },
-    {
-      "titel": "Knusper, Knusper mit dem Theater Malinka",
-      "datum": "2026-12-09",
-      "zeit": "",
-      "ort": "Fido - Die Bühne im Bergmannkiez",
-      "bezirk": "Kreuzberg",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 3 Jahren",
-      "alterVon": 3,
-      "preis": "unbekannt",
-      "beschreibung": "Ein Theaterstück für Kinder und Familien im Bergmannkiez.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-09T20:28:44+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/knusper-knusper-mit-dem-theater-malinka/berlin-kreuzberg",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-09-knusper-knusper-mit-dem-theater-malinka"
-    },
-    {
-      "titel": "Lotta zieht um",
-      "datum": "2026-12-09",
-      "zeit": "",
-      "ort": "ATZE Musiktheater",
-      "bezirk": "Wedding",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "unbekannt",
-      "beschreibung": "Theateraufführung für die ganze Familie nach Astrid Lindgren.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-09T20:28:44+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/lotta-zieht-um-berlin-wedding/berlin-wedding",
-      "lat": 52.5433,
-      "lng": 13.3516,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-09-lotta-zieht-um"
+      "pankow": true,
+      "id": "2026-12-10-eltern-kind-treff"
     },
     {
       "titel": "Hans im Glück",
@@ -248,6 +203,96 @@
       "imRing": true,
       "pankow": false,
       "id": "2026-12-10-hans-im-glueck"
+    },
+    {
+      "titel": "Neueröffnung: Build-A-Bear Workshop in Berlin - Alexa",
+      "datum": "2026-12-10",
+      "zeit": "",
+      "ort": "Build-A-Bear Workshop, Berlin Mitte",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "workshop"
+      ],
+      "alter": "ab 3 Jahren",
+      "alterVon": 3,
+      "preis": "",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-10T22:26:09+01:00",
+      "link": "https://www.kindaling.de/kreatives/neueroeffnung-build-a-bear-workshop-in-berlin-alexa/berlin-mitte",
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-10-neueroeffnung-build-a-bear-workshop-in-b"
+    },
+    {
+      "titel": "SPOOKY Charlottenburg",
+      "datum": "2026-12-10",
+      "zeit": "",
+      "ort": "Friedrichstadt-Palast Berlin, Berlin Mitte",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 5 Jahren",
+      "alterVon": 5,
+      "preis": "ab 9,80 €",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-10T22:26:09+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
+      "lat": 52.5239,
+      "lng": 13.3889,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-10-spooky-charlottenburg"
+    },
+    {
+      "titel": "Schneewittchen & Hase und Igel",
+      "datum": "2026-12-10",
+      "zeit": "",
+      "ort": "Monbijou Theater, Berlin Mitte",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-10T22:26:09+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
+      "lat": 52.5231,
+      "lng": 13.3948,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-10-schneewittchen-hase-und-igel"
+    },
+    {
+      "titel": "Weihnachten mit Bibi & Tina",
+      "datum": "2026-12-10",
+      "zeit": "",
+      "ort": "Theater des Westens, Berlin Charlottenburg",
+      "bezirk": "Charlottenburg-Wilmersdorf",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 3 Jahren",
+      "alterVon": 3,
+      "preis": "",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-10T22:26:09+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
+      "lat": 52.5059,
+      "lng": 13.329,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-10-weihnachten-mit-bibi-tina"
     },
     {
       "titel": "Baby an Bord – Stimme an!",
@@ -514,6 +559,29 @@
       "imRing": true,
       "pankow": false,
       "id": "2026-12-31-kids-noon-year-s-party"
+    },
+    {
+      "titel": "Sonntag im Nikolaiviertel",
+      "datum": "2027-01-03",
+      "zeit": "",
+      "ort": "Nikolaiviertel",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "museum",
+        "kunst"
+      ],
+      "alter": "",
+      "preis": "",
+      "beschreibung": "Kreative Mitmach-Angebote und Events in drei Museen für die ganze Familie.",
+      "quelle": "berlin.de",
+      "gefunden": "2026-12-10T22:26:09+01:00",
+      "link": "https://www.berlin.museum/veranstaltungen/sonntag-im-nikolaiviertel-januar?utm_source=berlin.de&utm_medium=ad&utm_campaign=familienadb.de",
+      "lat": 52.5169,
+      "lng": 13.4067,
+      "imRing": true,
+      "pankow": false,
+      "id": "2027-01-03-sonntag-im-nikolaiviertel"
     }
   ]
 }
