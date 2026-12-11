@@ -1,6 +1,6 @@
 {
   "status": {
-    "letzteSuche": "2026-12-10T22:26:09+01:00",
+    "letzteSuche": "2026-12-11T23:28:11+01:00",
     "horizontTage": 28
   },
   "events": [
@@ -116,31 +116,10 @@
       "id": "2026-11-28-besuch-vom-weihnachtsmann-bei-karls-in-e"
     },
     {
-      "titel": "\"Die Nährstoffgeschichte\" – Gemüsiales Kindertheater",
-      "datum": "2026-12-10",
-      "zeit": "",
-      "ort": "Kinderbühne im Prime Time Theater, Berlin Wedding",
-      "bezirk": "Wedding",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 5 Jahren",
-      "alterVon": 5,
-      "preis": "ab 7 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-10T22:26:09+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/die-naehrstoffgeschichte-gemuesiales-kindertheater/berlin-wedding",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-10-die-naehrstoffgeschichte-gemuesiales-kin"
-    },
-    {
       "titel": "Das Mädchen und die Finsternis",
-      "datum": "2026-12-10",
-      "zeit": "",
-      "ort": "SCHAUBUDE BERLIN, Berlin Prenzlauer Berg",
+      "datum": "2026-12-11",
+      "zeit": "11:00",
+      "ort": "SCHAUBUDE BERLIN",
       "bezirk": "Prenzlauer Berg",
       "kategorien": [
         "indoor",
@@ -151,148 +130,13 @@
       "preis": "ab 5 €",
       "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-10T22:26:09+01:00",
+      "gefunden": "2026-12-11T23:28:11+01:00",
       "link": "https://www.kindaling.de/veranstaltungen/berlin",
       "lat": 52.5409,
       "lng": 13.4391,
       "imRing": true,
       "pankow": true,
-      "id": "2026-12-10-das-maedchen-und-die-finsternis"
-    },
-    {
-      "titel": "Eltern-Kind-Treff",
-      "datum": "2026-12-10",
-      "zeit": "",
-      "ort": "Stadtbibliothek Pankow, Berlin Prenzlauer Berg",
-      "bezirk": "Prenzlauer Berg",
-      "kategorien": [
-        "indoor"
-      ],
-      "alter": "ab 0 Jahren",
-      "alterVon": 0,
-      "preis": "",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-10T22:26:09+01:00",
-      "link": "https://www.kindaling.de/eltern-treff/eltern-kind-treff-bettine-von-arnim-bibliothek/berlin-prenzlauer-berg",
-      "lat": 52.5418,
-      "lng": 13.4408,
-      "imRing": true,
-      "pankow": true,
-      "id": "2026-12-10-eltern-kind-treff"
-    },
-    {
-      "titel": "Hans im Glück",
-      "datum": "2026-12-10",
-      "zeit": "",
-      "ort": "ATZE Musiktheater",
-      "bezirk": "Wedding",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 6 Jahren",
-      "alterVon": 6,
-      "preis": "unbekannt",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-09T20:28:44+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/hans-im-glueck-atze-musiktheater/berlin-wedding",
-      "lat": 52.5433,
-      "lng": 13.3516,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-10-hans-im-glueck"
-    },
-    {
-      "titel": "Neueröffnung: Build-A-Bear Workshop in Berlin - Alexa",
-      "datum": "2026-12-10",
-      "zeit": "",
-      "ort": "Build-A-Bear Workshop, Berlin Mitte",
-      "bezirk": "Mitte",
-      "kategorien": [
-        "indoor",
-        "workshop"
-      ],
-      "alter": "ab 3 Jahren",
-      "alterVon": 3,
-      "preis": "",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-10T22:26:09+01:00",
-      "link": "https://www.kindaling.de/kreatives/neueroeffnung-build-a-bear-workshop-in-berlin-alexa/berlin-mitte",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-10-neueroeffnung-build-a-bear-workshop-in-b"
-    },
-    {
-      "titel": "SPOOKY Charlottenburg",
-      "datum": "2026-12-10",
-      "zeit": "",
-      "ort": "Friedrichstadt-Palast Berlin, Berlin Mitte",
-      "bezirk": "Mitte",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 5 Jahren",
-      "alterVon": 5,
-      "preis": "ab 9,80 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-10T22:26:09+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
-      "lat": 52.5239,
-      "lng": 13.3889,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-10-spooky-charlottenburg"
-    },
-    {
-      "titel": "Schneewittchen & Hase und Igel",
-      "datum": "2026-12-10",
-      "zeit": "",
-      "ort": "Monbijou Theater, Berlin Mitte",
-      "bezirk": "Mitte",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-10T22:26:09+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
-      "lat": 52.5231,
-      "lng": 13.3948,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-10-schneewittchen-hase-und-igel"
-    },
-    {
-      "titel": "Weihnachten mit Bibi & Tina",
-      "datum": "2026-12-10",
-      "zeit": "",
-      "ort": "Theater des Westens, Berlin Charlottenburg",
-      "bezirk": "Charlottenburg-Wilmersdorf",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 3 Jahren",
-      "alterVon": 3,
-      "preis": "",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-10T22:26:09+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
-      "lat": 52.5059,
-      "lng": 13.329,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-10-weihnachten-mit-bibi-tina"
+      "id": "2026-12-11-das-maedchen-und-die-finsternis"
     },
     {
       "titel": "Baby an Bord – Stimme an!",
@@ -316,6 +160,96 @@
       "imRing": true,
       "pankow": true,
       "id": "2026-12-11-baby-an-bord-stimme-an"
+    },
+    {
+      "titel": "Die Weihnachtsbäckerei - Das Musical",
+      "datum": "2026-12-11",
+      "zeit": "",
+      "ort": "Schmidts Tivoli GmbH",
+      "bezirk": "Tiergarten",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "ab 32,90 €",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-11T23:28:11+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/die-weihnachtsbaeckerei-das-musical-punch-l-ne-club-berlin/berlin-tiergarten",
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-11-die-weihnachtsbaeckerei-das-musical"
+    },
+    {
+      "titel": "Hase und Igel & Das tapfere Schneiderlein",
+      "datum": "2026-12-11",
+      "zeit": "",
+      "ort": "Monbijou Theater",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "unbekannt",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-11T23:28:11+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/hase-und-igel-das-tapfere-schneiderlein-maerchenhuetten-fuer-kinder-familien/berlin-mitte",
+      "lat": 52.5231,
+      "lng": 13.3948,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-11-hase-und-igel-das-tapfere-schneiderlein"
+    },
+    {
+      "titel": "SPOOKY Charlottenburg",
+      "datum": "2026-12-11",
+      "zeit": "",
+      "ort": "Friedrichstadt-Palast Berlin",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 5 Jahren",
+      "alterVon": 5,
+      "preis": "ab 9,80 €",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-11T23:28:11+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
+      "lat": 52.5239,
+      "lng": 13.3889,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-11-spooky-charlottenburg"
+    },
+    {
+      "titel": "Weihnachten mit Bibi & Tina",
+      "datum": "2026-12-11",
+      "zeit": "",
+      "ort": "Theater des Westens",
+      "bezirk": "Charlottenburg",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 3 Jahren",
+      "alterVon": 3,
+      "preis": "unbekannt",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-11T23:28:11+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
+      "lat": 52.5059,
+      "lng": 13.329,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-11-weihnachten-mit-bibi-tina"
     },
     {
       "titel": "Wintermarkt im Creative Hub - Selbstgemacht schenken",
