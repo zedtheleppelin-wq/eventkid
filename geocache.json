@@ -83,6 +83,10 @@
   52.4584,
   13.5815
  ],
+ "berlin neukölln|neukölln": [
+  52.4811,
+  13.4354
+ ],
  "berlin oberschöneweide|treptow-köpenick": [
   52.4676,
   13.5278
@@ -94,6 +98,10 @@
  "berliner kindertheater e. v., berlin märkisches viertel|reinickendorf": null,
  "berliner kindertheater e. v.|märkisches viertel": null,
  "berliner kindertheater e. v.|reinickendorf": null,
+ "berlinische galerie|friedrichshain-kreuzberg": [
+  52.5039,
+  13.3982
+ ],
  "berlinische galerie|kreuzberg": [
   52.5039,
   13.3982
@@ -183,6 +191,7 @@
   52.4257,
   13.4621
  ],
+ "glittery’s magical world, berlin köpenick|treptow-köpenick": null,
  "glittery’s magical world|köpenick": null,
  "glittery’s magical world|treptow-köpenick": null,
  "goerzwerk|steglitz-zehlendorf": [
@@ -214,6 +223,10 @@
  "hexenberg ensemble, berlin mitte|mitte": null,
  "hops und hopsi kinderprogramm|marzahn": null,
  "hops und hopsi kinderprogramm|spandau": null,
+ "horst-dohm-eisstadion|charlottenburg-wilmersdorf": [
+  52.4842,
+  13.3007
+ ],
  "horst-dohm-eisstadion|wilmersdorf": [
   52.4842,
   13.3007
@@ -262,6 +275,10 @@
   52.4877,
   13.3885
  ],
+ "kurt-tucholsky-bibliothek, berlin prenzlauer berg|prenzlauer berg": [
+  52.5329,
+  13.4322
+ ],
  "kurt-tucholsky-bibliothek|prenzlauer berg": [
   52.5329,
   13.4322
@@ -287,6 +304,10 @@
   52.4492,
   13.3422
  ],
+ "matthäuskirche, berlin steglitz|steglitz-zehlendorf": [
+  52.4563,
+  13.3177
+ ],
  "moabit|mitte": [
   52.5301,
   13.3425
@@ -303,6 +324,7 @@
   52.5231,
   13.3948
  ],
+ "montessori mother elc, berlin prenzlauer berg|prenzlauer berg": null,
  "mouse & bear books|friedrichshain": [
   52.508,
   13.4668
@@ -401,9 +423,11 @@
   52.5409,
   13.4391
  ],
+ "schmidts tivoli gmbh, berlin tiergarten|mitte": null,
  "schmidts tivoli gmbh, berlin tiergarten|tiergarten": null,
  "schmidts tivoli gmbh, punch l ne club|mitte": null,
  "schmidts tivoli gmbh|tiergarten": null,
+ "schmidts tivoli, berlin tiergarten|mitte": null,
  "schwartzsche villa, steglitz|steglitz": [
   52.4569,
   13.3194
@@ -533,10 +557,15 @@
   52.4827,
   13.172
  ],
+ "villa donnersmarck|steglitz-zehlendorf": [
+  52.4272,
+  13.2582
+ ],
  "villa donnersmarck|zehlendorf": [
   52.4272,
   13.2582
  ],
+ "waterland gmbh, berlin tegel|reinickendorf": null,
  "waterland gmbh|reinickendorf": null,
  "waterland gmbh|tegel": null,
  "wintergarten berlin, tiergarten|mitte": [
