@@ -130,6 +130,8 @@
  ],
  "erlebnismuseum samurai|mitte": null,
  "familien-classics, berlin märkisches viertel|reinickendorf": null,
+ "familienzentrum am nauener platz, berlin wedding|wedding": null,
+ "familienzentrum am nauener platz|wedding": null,
  "feld theater für junges publikum, berlin schöneberg|schöneberg": null,
  "feld theater für junges publikum|tempelhof-schöneberg": null,
  "fez wuhlheide|oberschöneweide": [
@@ -290,6 +292,10 @@
  "lingulino, charlottenburg|charlottenburg-wilmersdorf": null,
  "lohmühleninsel, flutgraben|kreuzberg": null,
  "lohmühleninsel, flutgraben|treptow-köpenick": null,
+ "lohmühleninsel|kreuzberg": [
+  52.497,
+  13.4493
+ ],
  "mansfield park bei vhs, lichtenrade|tempelhof-schöneberg": null,
  "mansfield park bei vhs|pankow": null,
  "markusplatz, steglitz|steglitz": [
@@ -505,6 +511,7 @@
   52.517,
   13.4772
  ],
+ "theater coq au vin, berlin mitte|mitte": null,
  "theater coq au vin|mitte": null,
  "theater der kleinen form, berlin friedrichshain|friedrichshain": [
   52.5118,
@@ -568,6 +575,10 @@
  "waterland gmbh, berlin tegel|reinickendorf": null,
  "waterland gmbh|reinickendorf": null,
  "waterland gmbh|tegel": null,
+ "wintergarten berlin, berlin tiergarten|tiergarten": [
+  52.5022,
+  13.3646
+ ],
  "wintergarten berlin, tiergarten|mitte": [
   52.5022,
   13.3646
