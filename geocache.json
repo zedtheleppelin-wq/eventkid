@@ -67,6 +67,10 @@
   52.5433,
   13.3516
  ],
+ "babylon|mitte": [
+  52.5259,
+  13.4114
+ ],
  "berlin dahlem|steglitz-zehlendorf": [
   52.4529,
   13.2907
@@ -130,9 +134,11 @@
  ],
  "erlebnismuseum samurai|mitte": null,
  "familien-classics, berlin märkisches viertel|reinickendorf": null,
+ "familien-classics|märkisches viertel": null,
  "familienzentrum am nauener platz, berlin wedding|wedding": null,
  "familienzentrum am nauener platz|wedding": null,
  "feld theater für junges publikum, berlin schöneberg|schöneberg": null,
+ "feld theater für junges publikum|schöneberg": null,
  "feld theater für junges publikum|tempelhof-schöneberg": null,
  "fez wuhlheide|oberschöneweide": [
   52.4579,

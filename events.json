@@ -1,29 +1,9 @@
 {
   "status": {
-    "letzteSuche": "2026-12-15T00:32:42+01:00",
+    "letzteSuche": "2026-12-16T02:36:36+01:00",
     "horizontTage": 28
   },
   "events": [
-    {
-      "titel": "Geschichten-Kiste",
-      "datum": "2026-11-17",
-      "zeit": "",
-      "ort": "Stadtbibliothek Pankow, Berlin Weißensee",
-      "bezirk": "Weißensee",
-      "kategorien": [
-        "kunst"
-      ],
-      "alter": "",
-      "preis": "",
-      "beschreibung": "Regelmäßige Vorlesestunde für Kinder.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-11-17T15:56:05+01:00",
-      "bis": "2026-12-15",
-      "link": "https://www.kindaling.de/lesungen/geschichten-kiste/berlin-weissensee",
-      "imRing": false,
-      "pankow": true,
-      "id": "2026-11-17-geschichten-kiste"
-    },
     {
       "alter": "Familien",
       "beschreibung": "Wintermarkt mit eigenem Rahmenprogramm für Kinder und Familien.",
@@ -118,32 +98,9 @@
       "id": "2026-11-20-weihnachtsmarkt-auf-der-lohmuehleninsel"
     },
     {
-      "titel": "Rotkäppchen & Schneewittchen – Märchenhütten",
-      "datum": "2026-12-15",
-      "zeit": "15:30",
-      "ort": "Monbijou Theater",
-      "bezirk": "Mitte",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "unbekannt",
-      "beschreibung": "Märchenaufführungen für Kinder und Familien.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-15T00:32:42+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/rotkaeppchen-schneewittchen-maerchenhuetten-fuer-kinder-familien/berlin-mitte",
-      "lat": 52.5231,
-      "lng": 13.3948,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-15-rotkaeppchen-schneewittchen-maerchenhuet"
-    },
-    {
       "titel": "Herr Eichhorn und der erste Schnee",
-      "datum": "2026-12-15",
-      "zeit": "15:30 Uhr",
+      "datum": "2026-12-16",
+      "zeit": "unbekannt",
       "ort": "SCHAUBUDE BERLIN",
       "bezirk": "Prenzlauer Berg",
       "kategorien": [
@@ -155,86 +112,19 @@
       "preis": "ab 5 €",
       "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-15T00:32:42+01:00",
+      "gefunden": "2026-12-16T02:36:36+01:00",
       "link": "https://www.kindaling.de/veranstaltungen/berlin",
       "lat": 52.5409,
       "lng": 13.4391,
       "imRing": true,
       "pankow": true,
-      "id": "2026-12-15-herr-eichhorn-und-der-erste-schnee"
-    },
-    {
-      "titel": "Die Nährstoffgeschichte – Gemüsiales Kindertheater",
-      "datum": "2026-12-15",
-      "zeit": "unbekannt",
-      "ort": "Kinderbühne im Prime Time Theater, Berlin Wedding",
-      "bezirk": "Wedding",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 5 Jahren",
-      "alterVon": 5,
-      "preis": "ab 7 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-15T00:32:42+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/die-naehrstoffgeschichte-gemuesiales-kindertheater/berlin-wedding",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-15-die-naehrstoffgeschichte-gemuesiales-kin"
-    },
-    {
-      "titel": "SPOOKY Charlottenburg",
-      "datum": "2026-12-15",
-      "zeit": "unbekannt",
-      "ort": "Friedrichstadt-Palast Berlin, Berlin Mitte",
-      "bezirk": "Mitte",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 5 Jahren",
-      "alterVon": 5,
-      "preis": "ab 9,80 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-15T00:32:42+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
-      "lat": 52.5239,
-      "lng": 13.3889,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-15-spooky-charlottenburg"
-    },
-    {
-      "titel": "Das NEINhorn",
-      "datum": "2026-12-15",
-      "zeit": "",
-      "ort": "ATZE Musiktheater, Berlin Wedding",
-      "bezirk": "Wedding",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "unbekannt",
-      "beschreibung": "Theaterstück für Kinder nach dem beliebten Buch.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-15T00:32:42+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/das-neinhorn-atze-musiktheater/berlin-wedding",
-      "lat": 52.5433,
-      "lng": 13.3516,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-15-das-neinhorn"
+      "id": "2026-12-16-herr-eichhorn-und-der-erste-schnee"
     },
     {
       "titel": "Das NEINhorn",
       "datum": "2026-12-16",
       "zeit": "",
-      "ort": "ATZE Musiktheater, Berlin Wedding",
+      "ort": "ATZE Musiktheater",
       "bezirk": "Wedding",
       "kategorien": [
         "indoor",
@@ -243,7 +133,7 @@
       "alter": "ab 4 Jahren",
       "alterVon": 4,
       "preis": "unbekannt",
-      "beschreibung": "",
+      "beschreibung": "Theaterstück für Kinder ab 4 Jahren im ATZE Musiktheater.",
       "quelle": "kindaling.de",
       "gefunden": "2026-12-15T00:32:42+01:00",
       "link": "https://www.kindaling.de/kindertheater-shows/das-neinhorn-atze-musiktheater/berlin-wedding",
@@ -252,6 +142,51 @@
       "imRing": true,
       "pankow": false,
       "id": "2026-12-16-das-neinhorn"
+    },
+    {
+      "titel": "Kinderwagenkino",
+      "datum": "2026-12-16",
+      "zeit": "",
+      "ort": "Babylon",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "",
+      "preis": "ab 9 €",
+      "beschreibung": "Kinoangebot für Eltern mit Babys.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-16T02:36:36+01:00",
+      "link": "https://www.kindaling.de/kino/kinderwagenkino/berlin-mitte",
+      "lat": 52.5259,
+      "lng": 13.4114,
+      "imRing": true,
+      "pankow": true,
+      "id": "2026-12-16-kinderwagenkino"
+    },
+    {
+      "titel": "Schneewittchen & Hase und Igel – Märchenhütten",
+      "datum": "2026-12-16",
+      "zeit": "",
+      "ort": "Monbijou Theater",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "unbekannt",
+      "beschreibung": "Märchenaufführungen für Kinder und Familien.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-16T02:36:36+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/schneewittchen-hase-und-igel-maerchenhuetten-fuer-kinder-familien/berlin-mitte",
+      "lat": 52.5231,
+      "lng": 13.3948,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-16-schneewittchen-hase-und-igel-maerchenhue"
     },
     {
       "titel": "Baby an Bord – Stimme an!",
