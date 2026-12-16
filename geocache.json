@@ -35,6 +35,10 @@
   52.4611,
   13.549
  ],
+ "astrid-lindgren-bühne, oberschöneweide|treptow-köpenick": [
+  52.4611,
+  13.549
+ ],
  "astrid-lindgren-bühne|oberschöneweide": [
   52.4611,
   13.549
@@ -135,6 +139,7 @@
  "erlebnismuseum samurai|mitte": null,
  "familien-classics, berlin märkisches viertel|reinickendorf": null,
  "familien-classics|märkisches viertel": null,
+ "familien-classics|reinickendorf": null,
  "familienzentrum am nauener platz, berlin wedding|wedding": null,
  "familienzentrum am nauener platz|wedding": null,
  "feld theater für junges publikum, berlin schöneberg|schöneberg": null,
@@ -277,6 +282,7 @@
  ],
  "kungerkiezinitiative e.v., berlin treptow|treptow": null,
  "kungerkiezinitiative e.v., berlin treptow|treptow-köpenick": null,
+ "kungerkiezinitiative e.v., treptow|treptow-köpenick": null,
  "kungerkiezinitiative e.v.|treptow": null,
  "kungerkiezinitiative e.v.|treptow-köpenick": null,
  "kurt mühlenhaupt museum|kreuzberg": [
@@ -435,6 +441,10 @@
   52.5409,
   13.4391
  ],
+ "schaubude berlin, prenzlauer berg|prenzlauer berg": [
+  52.5409,
+  13.4391
+ ],
  "schaubude berlin|prenzlauer berg": [
   52.5409,
   13.4391
@@ -557,6 +567,7 @@
  ],
  "theater jaro gbr, berlin wilmersdorf|charlottenburg-wilmersdorf": null,
  "theater jaro gbr, berlin wilmersdorf|wilmersdorf": null,
+ "theater jaro gbr, wilmersdorf|charlottenburg-wilmersdorf": null,
  "theater jaro gbr|charlottenburg-wilmersdorf": null,
  "theater jaro gbr|wilmersdorf": null,
  "tomorrow minds lab|berlin": null,

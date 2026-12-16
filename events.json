@@ -1,6 +1,6 @@
 {
   "status": {
-    "letzteSuche": "2026-12-16T02:36:36+01:00",
+    "letzteSuche": "2026-12-16T17:20:16+01:00",
     "horizontTage": 28
   },
   "events": [
@@ -187,6 +187,26 @@
       "imRing": true,
       "pankow": false,
       "id": "2026-12-16-schneewittchen-hase-und-igel-maerchenhue"
+    },
+    {
+      "titel": "Weihnachtshaus – Zeitreise ins alte Berlin",
+      "datum": "2026-12-16",
+      "zeit": "",
+      "ort": "Stiftung Stadtmuseum Berlin",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "museum"
+      ],
+      "alter": "",
+      "preis": "",
+      "beschreibung": "Entdeckt historische Weihnachtstraditionen, Spielzeuge und Weihnachtsschmuck von vor 200 Jahren.",
+      "quelle": "berlin.de",
+      "gefunden": "2026-12-16T17:20:16+01:00",
+      "link": "https://www.berlin.museum/veranstaltungen/weihnachtshaus",
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-16-weihnachtshaus-zeitreise-ins-alte-berlin"
     },
     {
       "titel": "Baby an Bord – Stimme an!",
