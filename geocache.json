@@ -11,6 +11,10 @@
   52.4587,
   13.3474
  ],
+ "alice-salomon-platz|hellersdorf": [
+  52.5367,
+  13.6049
+ ],
  "alte fasanerie lübars|reinickendorf": [
   52.6072,
   13.3635
@@ -128,9 +132,14 @@
   13.4173
  ],
  "build-a-bear workshop, berlin mitte|mitte": null,
+ "city unboxed|mitte": null,
  "deutsches technikmuseum|kreuzberg": [
   52.4972,
   13.3759
+ ],
+ "druckgraphik atelier|kreuzberg": [
+  52.5349,
+  13.433
  ],
  "druckgraphik atelier|wedding": [
   52.5349,
@@ -311,6 +320,10 @@
  "lohmühleninsel|treptow-köpenick": [
   52.497,
   13.4493
+ ],
+ "mahalla, oberschöneweide|treptow-köpenick": [
+  52.4595,
+  13.5237
  ],
  "mansfield park bei vhs, lichtenrade|tempelhof-schöneberg": null,
  "mansfield park bei vhs|pankow": null,
