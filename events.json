@@ -1,6 +1,6 @@
 {
   "status": {
-    "letzteSuche": "2026-12-17T12:57:11+01:00",
+    "letzteSuche": "2026-12-18T12:38:45+01:00",
     "horizontTage": 28
   },
   "events": [
@@ -98,55 +98,9 @@
       "id": "2026-11-20-weihnachtsmarkt-auf-der-lohmuehleninsel"
     },
     {
-      "titel": "Der Wolf und die 7 Geißlein & Fischer un sin Fru",
-      "datum": "2026-12-17",
-      "zeit": "16:00",
-      "ort": "Monbijou Theater",
-      "bezirk": "Mitte",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "unbekannt",
-      "beschreibung": "Märchenaufführung in der Märchenhütte für Kinder und Familien.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-17T12:57:11+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/der-wolf-und-die-7-geisslein-fischer-un-sin-fru-maerchenhuetten-fuer-kinder-familien/berlin-mitte",
-      "lat": 52.5231,
-      "lng": 13.3948,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-17-der-wolf-und-die-7-geisslein-fischer-un-"
-    },
-    {
-      "titel": "Das NEINhorn",
-      "datum": "2026-12-17",
-      "zeit": "",
-      "ort": "ATZE Musiktheater",
-      "bezirk": "Wedding",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "unbekannt",
-      "beschreibung": "Musiktheater-Aufführung für Kinder.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-17T12:57:11+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/das-neinhorn-atze-musiktheater/berlin-wedding",
-      "lat": 52.5433,
-      "lng": 13.3516,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-17-das-neinhorn"
-    },
-    {
       "titel": "Herr Eichhorn und der erste Schnee",
-      "datum": "2026-12-17",
-      "zeit": "",
+      "datum": "2026-12-18",
+      "zeit": "18:00",
       "ort": "SCHAUBUDE BERLIN",
       "bezirk": "Prenzlauer Berg",
       "kategorien": [
@@ -156,20 +110,20 @@
       "alter": "ab 3 Jahren",
       "alterVon": 3,
       "preis": "ab 5 €",
-      "beschreibung": "Theaterstück für Kinder.",
+      "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-17T12:57:11+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/herr-eichhorn-und-der-erste-schnee-schaubude-berlin/berlin-prenzlauer-berg",
+      "gefunden": "2026-12-18T12:38:45+01:00",
+      "link": "https://www.kindaling.de/veranstaltungen/berlin",
       "lat": 52.5409,
       "lng": 13.4391,
       "imRing": true,
       "pankow": true,
-      "id": "2026-12-17-herr-eichhorn-und-der-erste-schnee"
+      "id": "2026-12-18-herr-eichhorn-und-der-erste-schnee"
     },
     {
       "titel": "JANOSCHs Apfelmännchen - Puppenspiel mit Susi Claus",
-      "datum": "2026-12-17",
-      "zeit": "",
+      "datum": "2026-12-18",
+      "zeit": "18:00",
       "ort": "Fido - Die Bühne im Bergmannkiez",
       "bezirk": "Kreuzberg",
       "kategorien": [
@@ -178,55 +132,82 @@
       ],
       "alter": "ab 4 Jahren",
       "alterVon": 4,
-      "preis": "unbekannt",
-      "beschreibung": "Ein Puppenspiel für die ganze Familie.",
+      "preis": "",
+      "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-17T12:57:11+01:00",
+      "gefunden": "2026-12-18T12:38:45+01:00",
       "link": "https://www.kindaling.de/kindertheater-shows/janoschs-apfelmaennchen-puppenspiel-mit-susi-claus/berlin-kreuzberg",
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-17-janoschs-apfelmaennchen-puppenspiel-mit-"
+      "id": "2026-12-18-janoschs-apfelmaennchen-puppenspiel-mit-"
     },
     {
-      "titel": "Schnitzeljagd für Kinder in Berlin zu Weihnachten",
-      "datum": "2026-12-17",
-      "zeit": "",
-      "ort": "City Unboxed",
-      "bezirk": "Mitte",
+      "titel": "Krabbelgruppe im Nachbarschaftshaus Urbanstraße",
+      "datum": "2026-12-18",
+      "zeit": "18:00",
+      "ort": "Nachbarschaftshaus Urbanstraße",
+      "bezirk": "Kreuzberg",
       "kategorien": [
-        "outdoor",
-        "bewegung"
+        "indoor"
       ],
-      "alter": "ab 6 Jahren",
-      "alterVon": 6,
-      "preis": "unbekannt",
-      "beschreibung": "Weihnachtliche Schnitzeljagd durch die Stadt.",
+      "alter": "ab 0 Jahren",
+      "alterVon": 0,
+      "preis": "ab 0 €",
+      "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-17T12:57:11+01:00",
-      "link": "https://www.kindaling.de/fuehrungen-touren/schnitzeljagd-fuer-kinder-in-berlin-zu-weihnachten/berlin-mitte",
+      "gefunden": "2026-12-18T12:38:45+01:00",
+      "link": "https://www.kindaling.de/sonstige-veranstaltungen/krabbelgruppe-im-nachbarschaftshaus-urbanstrasse/berlin-kreuzberg",
+      "lat": 52.493,
+      "lng": 13.4076,
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-17-schnitzeljagd-fuer-kinder-in-berlin-zu-w"
+      "id": "2026-12-18-krabbelgruppe-im-nachbarschaftshaus-urba"
     },
     {
-      "titel": "Weihnachtshaus – Zeitreise ins alte Berlin",
-      "datum": "2026-12-17",
-      "zeit": "",
-      "ort": "Stiftung Stadtmuseum Berlin",
+      "titel": "Rotkäppchen & Hase und Igel – Märchenhütten",
+      "datum": "2026-12-18",
+      "zeit": "18:00",
+      "ort": "Monbijou Theater",
       "bezirk": "Mitte",
       "kategorien": [
         "indoor",
-        "museum"
+        "theater"
       ],
-      "alter": "",
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
       "preis": "",
-      "beschreibung": "Entdeckt Advents- und Weihnachtstraditionen von vor 200 Jahren mit historischem Spielzeug und Audioguide.",
-      "quelle": "berlin.de",
-      "gefunden": "2026-12-17T12:57:11+01:00",
-      "link": "https://www.berlin.museum/veranstaltungen/weihnachtshaus",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-18T12:38:45+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/rotkaeppchen-hase-und-igel-maerchenhuetten-fuer-kinder-familien/berlin-mitte",
+      "lat": 52.5231,
+      "lng": 13.3948,
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-17-weihnachtshaus-zeitreise-ins-alte-berlin"
+      "id": "2026-12-18-rotkaeppchen-hase-und-igel-maerchenhuett"
+    },
+    {
+      "titel": "Weihnachten mit Bibi & Tina",
+      "datum": "2026-12-18",
+      "zeit": "18:00",
+      "ort": "Theater des Westens",
+      "bezirk": "Charlottenburg",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 3 Jahren",
+      "alterVon": 3,
+      "preis": "",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-18T12:38:45+01:00",
+      "link": "https://www.kindaling.de/veranstaltungen/berlin",
+      "lat": 52.5059,
+      "lng": 13.329,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-18-weihnachten-mit-bibi-tina"
     },
     {
       "titel": "Baby an Bord – Stimme an!",
@@ -250,6 +231,93 @@
       "imRing": true,
       "pankow": true,
       "id": "2026-12-18-baby-an-bord-stimme-an"
+    },
+    {
+      "titel": "Die Weihnachtsbäckerei - Das Musical",
+      "datum": "2026-12-18",
+      "zeit": "",
+      "ort": "Schmidts Tivoli GmbH",
+      "bezirk": "Tiergarten",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "ab 32,90 €",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-18T12:38:45+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/die-weihnachtsbaeckerei-das-musical-punch-l-ne-club-berlin/berlin-tiergarten",
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-18-die-weihnachtsbaeckerei-das-musical"
+    },
+    {
+      "titel": "Die Weihnachtsgeschichte",
+      "datum": "2026-12-18",
+      "zeit": "",
+      "ort": "Galli Theater Berlin",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-18T12:38:45+01:00",
+      "link": "https://www.kindaling.de/weihnachtsferien/berlin",
+      "lat": 52.5258,
+      "lng": 13.3944,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-18-die-weihnachtsgeschichte"
+    },
+    {
+      "titel": "SPOOKY Charlottenburg",
+      "datum": "2026-12-18",
+      "zeit": "",
+      "ort": "Friedrichstadt-Palast Berlin",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 5 Jahren",
+      "alterVon": 5,
+      "preis": "ab 9,80 €",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-18T12:38:45+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
+      "lat": 52.5239,
+      "lng": 13.3889,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-18-spooky-charlottenburg"
+    },
+    {
+      "titel": "Weihnachtshaus – Zeitreise ins alte Berlin",
+      "datum": "2026-12-18",
+      "zeit": "",
+      "ort": "Stiftung Stadtmuseum Berlin",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "museum"
+      ],
+      "alter": "",
+      "preis": "",
+      "beschreibung": "Entdeckt historische Spielzeuge, Weihnachtsschmuck und Traditionen von vor 200 Jahren mit einem Audioguide.",
+      "quelle": "berlin.de",
+      "gefunden": "2026-12-18T12:38:45+01:00",
+      "link": "https://www.berlin.museum/veranstaltungen/weihnachtshaus",
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-18-weihnachtshaus-zeitreise-ins-alte-berlin"
     },
     {
       "titel": "Weihnachtslieder singen im Horst-Dohm-Eisstadion",
