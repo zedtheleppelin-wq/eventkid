@@ -79,6 +79,10 @@
   52.5259,
   13.4114
  ],
+ "berlin charlottenburg|charlottenburg-wilmersdorf": [
+  52.5043,
+  13.3026
+ ],
  "berlin dahlem|steglitz-zehlendorf": [
   52.4529,
   13.2907
@@ -87,6 +91,10 @@
   52.5104,
   13.4349
  ],
+ "berlin haselhorst|spandau": [
+  52.5399,
+  13.2265
+ ],
  "berlin kreuzberg|kreuzberg": [
   52.5022,
   13.3951
@@ -94,6 +102,10 @@
  "berlin köpenick|treptow-köpenick": [
   52.4584,
   13.5815
+ ],
+ "berlin mitte|mitte": [
+  52.5186,
+  13.3936
  ],
  "berlin neukölln|neukölln": [
   52.4811,
@@ -107,9 +119,33 @@
   52.5492,
   13.4156
  ],
+ "berlin tegel|reinickendorf": [
+  52.5882,
+  13.2897
+ ],
+ "berlin tempelhof|tempelhof-schöneberg": [
+  52.4712,
+  13.3775
+ ],
+ "berlin tiergarten|mitte": [
+  52.5144,
+  13.3365
+ ],
+ "berlin treptow|treptow-köpenick": [
+  52.4911,
+  13.4547
+ ],
+ "berlin wedding|wedding": [
+  52.5428,
+  13.367
+ ],
  "berliner kindertheater e. v., berlin märkisches viertel|reinickendorf": null,
  "berliner kindertheater e. v.|märkisches viertel": null,
  "berliner kindertheater e. v.|reinickendorf": null,
+ "berlinische galerie, kreuzberg|kreuzberg": [
+  52.5039,
+  13.3982
+ ],
  "berlinische galerie|friedrichshain-kreuzberg": [
   52.5039,
   13.3982
@@ -136,6 +172,10 @@
  "deutsches technikmuseum|kreuzberg": [
   52.4972,
   13.3759
+ ],
+ "domäne dahlem|steglitz-zehlendorf": [
+  52.4592,
+  13.2892
  ],
  "druckgraphik atelier|kreuzberg": [
   52.5349,
@@ -208,6 +248,7 @@
   52.5258,
   13.3944
  ],
+ "gemeindesaal der st. annen-kirche dahlem|steglitz-zehlendorf": null,
  "gertrud-junge-bibliothek, berlin buckow|neukölln": null,
  "gertrud-junge-bibliothek|buckow": [
   52.4257,
@@ -322,6 +363,10 @@
  "lohmühleninsel|treptow-köpenick": [
   52.497,
   13.4493
+ ],
+ "mahalla, oberschöneweide|oberschöneweide": [
+  52.4595,
+  13.5237
  ],
  "mahalla, oberschöneweide|treptow-köpenick": [
   52.4595,
@@ -443,6 +488,7 @@
   52.5098,
   13.3756
  ],
+ "punch l'ne club berlin|tiergarten": null,
  "punch l'ne club, berlin tiergarten|mitte": null,
  "punch l'ne club, berlin tiergarten|tiergarten": null,
  "punch l'ne club|mitte": null,
@@ -586,6 +632,10 @@
  "theater jaro gbr|charlottenburg-wilmersdorf": null,
  "theater jaro gbr|wilmersdorf": null,
  "tomorrow minds lab|berlin": null,
+ "ufa-fabrik|tempelhof-schöneberg": [
+  52.4541,
+  13.3821
+ ],
  "ufafabrik|tempelhof-schöneberg": [
   52.4541,
   13.3821
