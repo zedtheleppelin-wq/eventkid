@@ -244,6 +244,10 @@
   52.5239,
   13.3743
  ],
+ "galli theater berlin|dahlem": [
+  52.5258,
+  13.3944
+ ],
  "galli theater berlin|mitte": [
   52.5258,
   13.3944
@@ -304,6 +308,7 @@
   13.4226
  ],
  "kabarett theater die wühlmäuse|charlottenburg-wilmersdorf": null,
+ "kammerorchester unter den linden e.v.|tiergarten": null,
  "kammerpuppenspiele bielefeld|tempelhof": null,
  "karls erlebnis-dorf, wustermark|wustermark": null,
  "karls erlebnis-dorf|wustermark": null,
@@ -493,6 +498,7 @@
  "punch l'ne club, berlin tiergarten|tiergarten": null,
  "punch l'ne club|mitte": null,
  "punch l-ne club|tiergarten": null,
+ "puppentheater fingerleicht|charlottenburg": null,
  "raquel|charlottenburg": null,
  "reinickendorf|reinickendorf": [
   52.5712,
