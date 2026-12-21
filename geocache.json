@@ -39,6 +39,10 @@
   52.4611,
   13.549
  ],
+ "astrid-lindgren-bühne, oberschöneweide|oberschöneweide": [
+  52.4611,
+  13.549
+ ],
  "astrid-lindgren-bühne, oberschöneweide|treptow-köpenick": [
   52.4611,
   13.549
@@ -216,6 +220,7 @@
  ],
  "fido - die bühne im bergmannkiez, berlin kreuzberg|friedrichshain-kreuzberg": null,
  "fido - die bühne im bergmannkiez, berlin kreuzberg|kreuzberg": null,
+ "fido - die bühne im bergmannkiez, kreuzberg|kreuzberg": null,
  "fido - die bühne im bergmannkiez|friedrichshain-kreuzberg": null,
  "fido - die bühne im bergmannkiez|kreuzberg": null,
  "flutgraben|treptow-köpenick": [
@@ -244,6 +249,8 @@
   52.5239,
   13.3743
  ],
+ "galli theater berlin, domäne dahlem|dahlem": null,
+ "galli theater berlin, heckmann höfe|mitte": null,
  "galli theater berlin|dahlem": [
   52.5258,
   13.3944
@@ -369,6 +376,10 @@
   52.497,
   13.4493
  ],
+ "mahalla, oberschöneweide|köpenick": [
+  52.4595,
+  13.5237
+ ],
  "mahalla, oberschöneweide|oberschöneweide": [
   52.4595,
   13.5237
@@ -404,6 +415,10 @@
   13.3694
  ],
  "monbijou theater, berlin mitte|mitte": [
+  52.5231,
+  13.3948
+ ],
+ "monbijou theater, mitte|mitte": [
   52.5231,
   13.3948
  ],
@@ -481,6 +496,10 @@
   52.5171,
   13.3961
  ],
+ "parkeisenbahn wuhlheide|köpenick": [
+  52.4684,
+  13.554
+ ],
  "philipp-schaeffer-bibliothek, berlin mitte|mitte": [
   52.5316,
   13.3987
@@ -496,6 +515,7 @@
  "punch l'ne club berlin|tiergarten": null,
  "punch l'ne club, berlin tiergarten|mitte": null,
  "punch l'ne club, berlin tiergarten|tiergarten": null,
+ "punch l'ne club, tiergarten|tiergarten": null,
  "punch l'ne club|mitte": null,
  "punch l-ne club|tiergarten": null,
  "puppentheater fingerleicht|charlottenburg": null,
