@@ -168,6 +168,10 @@
   13.439
  ],
  "blauezitrone - kunstatelier für kinder und events|friedenau": null,
+ "botanischer garten|steglitz-zehlendorf": [
+  52.4544,
+  13.3041
+ ],
  "britzer garten|neukölln": [
   52.4338,
   13.4173
@@ -518,6 +522,7 @@
   52.5098,
   13.3756
  ],
+ "punch l ne club, berlin tiergarten|tiergarten": null,
  "punch l'ne club berlin|tiergarten": null,
  "punch l'ne club, berlin tiergarten|mitte": null,
  "punch l'ne club, berlin tiergarten|tiergarten": null,
@@ -582,7 +587,12 @@
  ],
  "stadtbibliothek pankow, berlin weißensee|pankow": null,
  "stadtbibliothek pankow, berlin weißensee|weißensee": null,
+ "stadtbibliothek pankow, buch / karow|pankow": null,
  "stadtbibliothek pankow|buch / karow": [
+  52.5418,
+  13.4408
+ ],
+ "stadtbibliothek pankow|pankow": [
   52.5418,
   13.4408
  ],
@@ -595,6 +605,8 @@
   13.4408
  ],
  "stadtbibliothek reinickendorf, berlin tegel|reinickendorf": null,
+ "stadtbibliothek reinickendorf, märkisches viertel|reinickendorf": null,
+ "stadtbibliothek reinickendorf, tegel|reinickendorf": null,
  "stadtbibliothek reinickendorf|märkisches viertel": null,
  "stadtbibliothek reinickendorf|reinickendorf": null,
  "stadtbibliothek reinickendorf|tegel": null,
@@ -625,6 +637,7 @@
   13.4772
  ],
  "theater coq au vin, berlin mitte|mitte": null,
+ "theater coq au vin, berlin neukölln|neukölln": null,
  "theater coq au vin|mitte": null,
  "theater der kleinen form, berlin friedrichshain|friedrichshain": [
   52.5118,
@@ -667,6 +680,7 @@
  "theater jaro gbr, wilmersdorf|charlottenburg-wilmersdorf": null,
  "theater jaro gbr|charlottenburg-wilmersdorf": null,
  "theater jaro gbr|wilmersdorf": null,
+ "theaterzelt wilmersdorf|wilmersdorf": null,
  "tomorrow minds lab|berlin": null,
  "ufa-fabrik|tempelhof-schöneberg": [
   52.4541,
