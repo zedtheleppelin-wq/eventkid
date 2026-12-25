@@ -198,6 +198,7 @@
  "familien-classics, berlin märkisches viertel|reinickendorf": null,
  "familien-classics|märkisches viertel": null,
  "familien-classics|reinickendorf": null,
+ "familienanlauf e.v.|hohenschönhausen": null,
  "familienzentrum am nauener platz, berlin wedding|wedding": null,
  "familienzentrum am nauener platz|wedding": null,
  "feld theater für junges publikum, berlin schöneberg|schöneberg": null,
@@ -416,6 +417,7 @@
   52.4563,
   13.3177
  ],
+ "meine ballettwelt|berlin": null,
  "moabit|mitte": [
   52.5301,
   13.3425
@@ -441,6 +443,7 @@
   52.508,
   13.4668
  ],
+ "märchenhütten, monbijou theater|mitte": null,
  "nachbarschaftshaus urbanstraße, berlin kreuzberg|kreuzberg": [
   52.493,
   13.4076
@@ -639,6 +642,7 @@
  "theater coq au vin, berlin mitte|mitte": null,
  "theater coq au vin, berlin neukölln|neukölln": null,
  "theater coq au vin|mitte": null,
+ "theater coq au vin|neukölln": null,
  "theater der kleinen form, berlin friedrichshain|friedrichshain": [
   52.5118,
   13.4488

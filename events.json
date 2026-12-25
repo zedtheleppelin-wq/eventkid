@@ -1,6 +1,6 @@
 {
   "status": {
-    "letzteSuche": "2026-12-24T13:50:11+01:00",
+    "letzteSuche": "2026-12-25T13:40:29+01:00",
     "horizontTage": 28
   },
   "events": [
@@ -28,204 +28,6 @@
       "id": "2026-11-18-wintermarkt-humboldt-forum"
     },
     {
-      "titel": "Frau Holle - Figurentheater Märchenteppich",
-      "datum": "2026-12-24",
-      "zeit": "14:00 Uhr (Beispielzeit für Figurentheater, bitte prüfen Sie die Website für exakte Zeiten am 24.12.)",
-      "ort": "Fido - Die Bühne im Bergmannkiez",
-      "bezirk": "Kreuzberg",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "ab 7 €",
-      "beschreibung": "Ein klassisches Märchen als Figurentheater für Kinder ab 4 Jahren.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-23T13:43:56+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/frau-holle-figurentheater-maerchenteppich/berlin-kreuzberg",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-24-frau-holle-figurentheater-maerchenteppic"
-    },
-    {
-      "titel": "Märchen im Glaspalast: Fischer un sin Fru, Der gestiefelte..",
-      "datum": "2026-12-24",
-      "zeit": "14:00 Uhr (Beispielzeit für Märchenaufführungen am 24.12.)",
-      "ort": "Hexenberg Ensemble, Berlin Mitte",
-      "bezirk": "Mitte",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "ab 7 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-24T13:50:11+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/maerchen-im-glaspalast-fischer-un-sin-fru-der-gestiefelte/berlin-mitte",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-24-maerchen-im-glaspalast-fischer-un-sin-fr"
-    },
-    {
-      "titel": "Bilderbuchkino am Nachmittag",
-      "datum": "2026-12-24",
-      "zeit": "",
-      "ort": "Stadtbibliothek Pankow",
-      "bezirk": "Pankow",
-      "kategorien": [
-        "indoor",
-        "kunst"
-      ],
-      "alter": "ab 3 Jahren",
-      "alterVon": 3,
-      "preis": "",
-      "beschreibung": "Bilderbuchkino für Kinder im Alter von 3 bis 6 Jahren.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-24T13:50:11+01:00",
-      "link": "https://www.kindaling.de/kino/bilderbuchkino-am-nachmittag/berlin-pankow",
-      "lat": 52.5418,
-      "lng": 13.4408,
-      "imRing": true,
-      "pankow": true,
-      "id": "2026-12-24-bilderbuchkino-am-nachmittag"
-    },
-    {
-      "titel": "Bilderbuchkino in der Dudenstraße",
-      "datum": "2026-12-24",
-      "zeit": "",
-      "ort": "Stadtbibliothek Friedrichshain-Kreuzberg",
-      "bezirk": "Kreuzberg",
-      "kategorien": [
-        "indoor",
-        "kunst"
-      ],
-      "alter": "ab 3 Jahren",
-      "alterVon": 3,
-      "preis": "",
-      "beschreibung": "Bilderbuchkino für kleine Kinder.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-24T13:50:11+01:00",
-      "link": "https://www.kindaling.de/lesungen/bilderbuchkino-in-der-dudenstrasse/berlin-kreuzberg",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-24-bilderbuchkino-in-der-dudenstrasse"
-    },
-    {
-      "titel": "Codingnachmittag",
-      "datum": "2026-12-24",
-      "zeit": "",
-      "ort": "Stadtbibliothek Pankow",
-      "bezirk": "Prenzlauer Berg",
-      "kategorien": [
-        "indoor",
-        "workshop"
-      ],
-      "alter": "ab 6 Jahren",
-      "alterVon": 6,
-      "preis": "",
-      "beschreibung": "Ein kreativer Nachmittag rund um das Thema Coding.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-24T13:50:11+01:00",
-      "link": "https://www.kindaling.de/kreatives/codingnachmittag/berlin-prenzlauer-berg",
-      "lat": 52.5418,
-      "lng": 13.4408,
-      "imRing": true,
-      "pankow": true,
-      "id": "2026-12-24-codingnachmittag"
-    },
-    {
-      "titel": "Der Nussknacker – Grand Classic Ballet mit Live-Orchester",
-      "datum": "2026-12-24",
-      "zeit": "",
-      "ort": "Berlin Friedrichshain",
-      "bezirk": "Friedrichshain",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "",
-      "preis": "",
-      "beschreibung": "Klassisches Ballett mit Live-Orchester für die ganze Familie.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-24T13:50:11+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/der-nussknacker-grand-classic-ballet-mit-live-orchester/berlin-friedrichshain",
-      "lat": 52.5104,
-      "lng": 13.4349,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-24-der-nussknacker-grand-classic-ballet-mit"
-    },
-    {
-      "titel": "Die Weihnachtsgeschichte",
-      "datum": "2026-12-24",
-      "zeit": "",
-      "ort": "Galli Theater Berlin",
-      "bezirk": "Mitte",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-23T13:43:56+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/die-weihnachtsgeschichte-galli-theater-berlin-in-den-heckmann-hoefen/berlin-mitte",
-      "lat": 52.5258,
-      "lng": 13.3944,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-24-die-weihnachtsgeschichte"
-    },
-    {
-      "titel": "LEGO-Nachmittag",
-      "datum": "2026-12-24",
-      "zeit": "",
-      "ort": "Stadtbibliothek Pankow, Buch / Karow",
-      "bezirk": "Pankow",
-      "kategorien": [
-        "indoor",
-        "kunst"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "",
-      "beschreibung": "Kreativer Nachmittag mit LEGO für Kinder.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-24T13:50:11+01:00",
-      "link": "https://www.kindaling.de/kreatives/lego-nachmittag-stadtteilbibliothek-buch/berlin-buch-karow",
-      "imRing": false,
-      "pankow": true,
-      "id": "2026-12-24-lego-nachmittag"
-    },
-    {
-      "titel": "Lesemäuse: Geschichtenzeit für Kinder",
-      "datum": "2026-12-24",
-      "zeit": "",
-      "ort": "Stadtbibliothek Pankow",
-      "bezirk": "Prenzlauer Berg",
-      "kategorien": [
-        "indoor",
-        "kunst"
-      ],
-      "alter": "ab 3 Jahren",
-      "alterVon": 3,
-      "preis": "",
-      "beschreibung": "Eine gemütliche Geschichtenzeit für Kinder.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-24T13:50:11+01:00",
-      "link": "https://www.kindaling.de/lesungen/lesemaeuse-geschichtenzeit-fuer-kinder/berlin-prenzlauer-berg",
-      "lat": 52.5418,
-      "lng": 13.4408,
-      "imRing": true,
-      "pankow": true,
-      "id": "2026-12-24-lesemaeuse-geschichtenzeit-fuer-kinder"
-    },
-    {
       "titel": "Hase und Igel & Der gestiefelte Kater – Märchenhütten",
       "datum": "2026-12-25",
       "zeit": "14:00 Uhr",
@@ -238,7 +40,7 @@
       "alter": "ab 4 Jahren",
       "alterVon": 4,
       "preis": "",
-      "beschreibung": "",
+      "beschreibung": "Märchenaufführungen für Kinder und Familien.",
       "quelle": "kindaling.de",
       "gefunden": "2026-12-24T13:50:11+01:00",
       "link": "https://www.kindaling.de/kindertheater-shows/hase-und-igel-der-gestiefelte-kater-maerchenhuetten-fuer-kinder-familien/berlin-mitte",
@@ -252,7 +54,7 @@
       "titel": "Der himmlische Zirkus",
       "datum": "2026-12-25",
       "zeit": "15:00 Uhr",
-      "ort": "Theater Coq Au Vin, Berlin Mitte",
+      "ort": "Theater Coq Au Vin",
       "bezirk": "Mitte",
       "kategorien": [
         "indoor",
@@ -261,10 +63,10 @@
       "alter": "ab 3 Jahren",
       "alterVon": 3,
       "preis": "ab 12 €",
-      "beschreibung": "",
+      "beschreibung": "Eine Zirkusshow für die ganze Familie.",
       "quelle": "kindaling.de",
       "gefunden": "2026-12-24T13:50:11+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
+      "link": "https://www.kindaling.de/kindertheater-shows/der-himmlische-zirkus-aecfe32c-9145-4824-913f-e729b35e582b/berlin-mitte",
       "imRing": true,
       "pankow": false,
       "id": "2026-12-25-der-himmlische-zirkus"
@@ -282,13 +84,77 @@
       "alter": "ab 4 Jahren",
       "alterVon": 4,
       "preis": "ab 32,90 €",
-      "beschreibung": "",
+      "beschreibung": "Das bekannte Musical für die ganze Familie.",
       "quelle": "kindaling.de",
       "gefunden": "2026-12-24T13:50:11+01:00",
       "link": "https://www.kindaling.de/kindertheater-shows/die-weihnachtsbaeckerei-das-musical-punch-l-ne-club-berlin/berlin-tiergarten",
       "imRing": true,
       "pankow": false,
       "id": "2026-12-25-die-weihnachtsbaeckerei-das-musical"
+    },
+    {
+      "titel": "Der gestiefelte Kater & Hase und Igel",
+      "datum": "2026-12-25",
+      "zeit": "16:00",
+      "ort": "Märchenhütten, Monbijou Theater",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "",
+      "beschreibung": "Märchenaufführungen für Kinder und Familien.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-25T13:40:29+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/der-gestiefelte-kater-hase-und-igel-maerchenhuetten-fuer-kinder-familien/berlin-mitte",
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-25-der-gestiefelte-kater-hase-und-igel"
+    },
+    {
+      "titel": "Krabbelgruppe im Nachbarschaftshaus Urbanstraße",
+      "datum": "2026-12-25",
+      "zeit": "",
+      "ort": "Nachbarschaftshaus Urbanstraße",
+      "bezirk": "Kreuzberg",
+      "kategorien": [
+        "indoor"
+      ],
+      "alter": "ab 0 Jahren",
+      "alterVon": 0,
+      "preis": "ab 0 €",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-25T13:40:29+01:00",
+      "link": "https://www.kindaling.de/sonstige-veranstaltungen/krabbelgruppe-im-nachbarschaftshaus-urbanstrasse/berlin-kreuzberg",
+      "lat": 52.493,
+      "lng": 13.4076,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-25-krabbelgruppe-im-nachbarschaftshaus-urba"
+    },
+    {
+      "titel": "Mein Nussknacker, eine Aufführung für die ganze Familie",
+      "datum": "2026-12-25",
+      "zeit": "",
+      "ort": "Meine Ballettwelt",
+      "bezirk": "stadtweit",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "ab 15 €",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-25T13:40:29+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/mein-nussknacker-eine-auffuehrung-fuer-die-ganze-familie/berlin",
+      "imRing": true,
+      "pankow": true,
+      "id": "2026-12-25-mein-nussknacker-eine-auffuehrung-fuer-d"
     },
     {
       "titel": "Veranstaltungen am 1. Weihnachtsfeiertag",
