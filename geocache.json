@@ -301,6 +301,7 @@
  ],
  "haus und garten der lebenshilfe|berlin": null,
  "hexenberg ensemble, berlin mitte|mitte": null,
+ "hexenberg ensemble|mitte": null,
  "holland-park|panketal": null,
  "hops und hopsi kinderprogramm|marzahn": null,
  "hops und hopsi kinderprogramm|spandau": null,
@@ -311,6 +312,10 @@
  "horst-dohm-eisstadion|wilmersdorf": [
   52.4842,
   13.3007
+ ],
+ "humboldt-bibliothek|reinickendorf": [
+  52.5919,
+  13.2806
  ],
  "jugendkunstschule atrium|wittenau": null,
  "junges tanzhaus berlin, berlin neukölln|neukölln": [
@@ -326,6 +331,7 @@
  "kammerpuppenspiele bielefeld|tempelhof": null,
  "karls erlebnis-dorf, wustermark|wustermark": null,
  "karls erlebnis-dorf|wustermark": null,
+ "karmanoia ug|mitte": null,
  "kegs gmbh|weißensee": null,
  "kinderbühne im prime time theater, berlin wedding|wedding": null,
  "kinderbühne im prime time theater|wedding": null,
@@ -576,6 +582,10 @@
  "späth’sche baumschulen|treptow-köpenick": [
   52.4523,
   13.4731
+ ],
+ "staatliche museen zu berlin|tiergarten": [
+  52.5095,
+  13.3646
  ],
  "stadtbibliothek friedrichshain-kreuzberg, berlin friedrichshain|friedrichshain": null,
  "stadtbibliothek friedrichshain-kreuzberg|kreuzberg": null,

@@ -1,6 +1,6 @@
 {
   "status": {
-    "letzteSuche": "2026-12-25T13:40:29+01:00",
+    "letzteSuche": "2026-12-26T12:58:08+01:00",
     "horizontTage": 28
   },
   "events": [
@@ -28,54 +28,10 @@
       "id": "2026-11-18-wintermarkt-humboldt-forum"
     },
     {
-      "titel": "Hase und Igel & Der gestiefelte Kater – Märchenhütten",
-      "datum": "2026-12-25",
-      "zeit": "14:00 Uhr",
-      "ort": "Monbijou Theater, Berlin Mitte",
-      "bezirk": "Mitte",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "",
-      "beschreibung": "Märchenaufführungen für Kinder und Familien.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-24T13:50:11+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/hase-und-igel-der-gestiefelte-kater-maerchenhuetten-fuer-kinder-familien/berlin-mitte",
-      "lat": 52.5231,
-      "lng": 13.3948,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-25-hase-und-igel-der-gestiefelte-kater-maer"
-    },
-    {
-      "titel": "Der himmlische Zirkus",
-      "datum": "2026-12-25",
-      "zeit": "15:00 Uhr",
-      "ort": "Theater Coq Au Vin",
-      "bezirk": "Mitte",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 3 Jahren",
-      "alterVon": 3,
-      "preis": "ab 12 €",
-      "beschreibung": "Eine Zirkusshow für die ganze Familie.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-24T13:50:11+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/der-himmlische-zirkus-aecfe32c-9145-4824-913f-e729b35e582b/berlin-mitte",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-25-der-himmlische-zirkus"
-    },
-    {
       "titel": "Die Weihnachtsbäckerei - Das Musical",
-      "datum": "2026-12-25",
-      "zeit": "15:00 Uhr (Beispielzeit für Musical am 25.12.)",
-      "ort": "Punch L Ne Club, Berlin Tiergarten",
+      "datum": "2026-12-26",
+      "zeit": "10:00–19:00",
+      "ort": "Schmidts Tivoli GmbH",
       "bezirk": "Tiergarten",
       "kategorien": [
         "indoor",
@@ -84,61 +40,18 @@
       "alter": "ab 4 Jahren",
       "alterVon": 4,
       "preis": "ab 32,90 €",
-      "beschreibung": "Das bekannte Musical für die ganze Familie.",
+      "beschreibung": "Musical-Aufführung für die ganze Familie.",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-24T13:50:11+01:00",
+      "gefunden": "2026-12-26T12:58:08+01:00",
       "link": "https://www.kindaling.de/kindertheater-shows/die-weihnachtsbaeckerei-das-musical-punch-l-ne-club-berlin/berlin-tiergarten",
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-25-die-weihnachtsbaeckerei-das-musical"
-    },
-    {
-      "titel": "Der gestiefelte Kater & Hase und Igel",
-      "datum": "2026-12-25",
-      "zeit": "16:00",
-      "ort": "Märchenhütten, Monbijou Theater",
-      "bezirk": "Mitte",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "",
-      "beschreibung": "Märchenaufführungen für Kinder und Familien.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-25T13:40:29+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/der-gestiefelte-kater-hase-und-igel-maerchenhuetten-fuer-kinder-familien/berlin-mitte",
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-25-der-gestiefelte-kater-hase-und-igel"
-    },
-    {
-      "titel": "Krabbelgruppe im Nachbarschaftshaus Urbanstraße",
-      "datum": "2026-12-25",
-      "zeit": "",
-      "ort": "Nachbarschaftshaus Urbanstraße",
-      "bezirk": "Kreuzberg",
-      "kategorien": [
-        "indoor"
-      ],
-      "alter": "ab 0 Jahren",
-      "alterVon": 0,
-      "preis": "ab 0 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-25T13:40:29+01:00",
-      "link": "https://www.kindaling.de/sonstige-veranstaltungen/krabbelgruppe-im-nachbarschaftshaus-urbanstrasse/berlin-kreuzberg",
-      "lat": 52.493,
-      "lng": 13.4076,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-25-krabbelgruppe-im-nachbarschaftshaus-urba"
+      "id": "2026-12-26-die-weihnachtsbaeckerei-das-musical"
     },
     {
       "titel": "Mein Nussknacker, eine Aufführung für die ganze Familie",
-      "datum": "2026-12-25",
-      "zeit": "",
+      "datum": "2026-12-26",
+      "zeit": "10:00–19:00",
       "ort": "Meine Ballettwelt",
       "bezirk": "stadtweit",
       "kategorien": [
@@ -148,55 +61,189 @@
       "alter": "ab 4 Jahren",
       "alterVon": 4,
       "preis": "ab 15 €",
-      "beschreibung": "",
+      "beschreibung": "Eine Nussknacker-Aufführung für die ganze Familie.",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-25T13:40:29+01:00",
+      "gefunden": "2026-12-26T12:58:08+01:00",
       "link": "https://www.kindaling.de/kindertheater-shows/mein-nussknacker-eine-auffuehrung-fuer-die-ganze-familie/berlin",
       "imRing": true,
       "pankow": true,
-      "id": "2026-12-25-mein-nussknacker-eine-auffuehrung-fuer-d"
+      "id": "2026-12-26-mein-nussknacker-eine-auffuehrung-fuer-d"
     },
     {
-      "titel": "Veranstaltungen am 1. Weihnachtsfeiertag",
-      "datum": "2026-12-25",
-      "zeit": "",
-      "ort": "Berlin",
-      "bezirk": "stadtweit",
+      "titel": "Zwei für mich, einer für dich",
+      "datum": "2026-12-26",
+      "zeit": "10:00–19:00",
+      "ort": "ATZE Musiktheater",
+      "bezirk": "Wedding",
       "kategorien": [
-        "fest"
-      ],
-      "alter": "",
-      "preis": "",
-      "beschreibung": "Übersicht zu Events, Konzerten und Ausstellungen am 1. Weihnachtsfeiertag in Berlin.",
-      "quelle": "berlin.de",
-      "gefunden": "2026-12-24T13:50:11+01:00",
-      "link": "https://www.berlin.de/tickets/weihnachten/5106508-2898719-veranstaltungen-am-1-weihnachtsfeiertag.html",
-      "imRing": true,
-      "pankow": true,
-      "id": "2026-12-25-veranstaltungen-am-1-weihnachtsfeiertag"
-    },
-    {
-      "titel": "Weihnachten mit Bibi & Tina",
-      "datum": "2026-12-25",
-      "zeit": "",
-      "ort": "Theater des Westens, Berlin Charlottenburg",
-      "bezirk": "Charlottenburg",
-      "kategorien": [
-        "indoor",
-        "theater"
+        "theater",
+        "indoor"
       ],
       "alter": "ab 3 Jahren",
       "alterVon": 3,
-      "preis": "",
-      "beschreibung": "Ein weihnachtliches Theatererlebnis mit den beliebten Charakteren Bibi & Tina.",
+      "preis": "ab 9 €",
+      "beschreibung": "Ein Theaterstück für die ganze Familie im ATZE Musiktheater.",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-24T13:50:11+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/weihnachten-mit-bibi-tina-theater-des-westens/berlin-charlottenburg",
-      "lat": 52.5059,
-      "lng": 13.329,
+      "gefunden": "2026-12-26T12:58:08+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/zwei-fuer-mich-einer-fuer-dich-atze-musiktheater/berlin-wedding",
+      "lat": 52.5433,
+      "lng": 13.3516,
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-25-weihnachten-mit-bibi-tina"
+      "id": "2026-12-26-zwei-fuer-mich-einer-fuer-dich"
+    },
+    {
+      "titel": "Bissige Miniaturen – Erweck den Schabernack zum Leben",
+      "datum": "2026-12-26",
+      "zeit": "",
+      "ort": "Staatliche Museen zu Berlin",
+      "bezirk": "Tiergarten",
+      "kategorien": [
+        "indoor",
+        "kunst"
+      ],
+      "alter": "ab 6 Jahren",
+      "alterVon": 6,
+      "preis": "",
+      "beschreibung": "Kreatives Angebot für Familien in den Staatlichen Museen.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-26T12:58:08+01:00",
+      "link": "https://www.kindaling.de/kreatives/bissige-miniaturen-erweck-den-schabernack-zum-leben/berlin-tiergarten",
+      "lat": 52.5095,
+      "lng": 13.3646,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-26-bissige-miniaturen-erweck-den-schabernac"
+    },
+    {
+      "titel": "Die große Zaubershow des Ala Labama",
+      "datum": "2026-12-26",
+      "zeit": "",
+      "ort": "Theater Coq Au Vin",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "theater",
+        "indoor"
+      ],
+      "alter": "ab 2 Jahren",
+      "alterVon": 2,
+      "preis": "ab 12 €",
+      "beschreibung": "Zaubershow für Kinder und Familien.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-26T12:58:08+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/die-grosse-zaubershow-des-ala-labama-439942e0-3ddb-45f4-8713-863d68242846/berlin-mitte",
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-26-die-grosse-zaubershow-des-ala-labama"
+    },
+    {
+      "titel": "Eisbahnen in Berlin",
+      "datum": "2026-12-26",
+      "zeit": "",
+      "ort": "stadtweit",
+      "bezirk": "stadtweit",
+      "kategorien": [
+        "outdoor",
+        "bewegung"
+      ],
+      "alter": "",
+      "preis": "",
+      "beschreibung": "Die Berliner Eisbahnen bieten in der Wintersaison Möglichkeiten zum Eislaufen für die ganze Familie.",
+      "quelle": "berlin.de",
+      "gefunden": "2026-12-26T12:58:08+01:00",
+      "link": "https://www.berlin.de/special/sport-und-fitness/eisbahn/",
+      "imRing": true,
+      "pankow": true,
+      "id": "2026-12-26-eisbahnen-in-berlin"
+    },
+    {
+      "titel": "Märchen im Glaspalast: Hans im Glück | Hase und Igel",
+      "datum": "2026-12-26",
+      "zeit": "",
+      "ort": "Hexenberg Ensemble",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "theater",
+        "indoor"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "ab 7 €",
+      "beschreibung": "Märchenaufführungen für Kinder und Familien.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-26T12:58:08+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/maerchen-im-glaspalast-hans-im-glueck-hase-und-igel-berlin-mitte/berlin-mitte",
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-26-maerchen-im-glaspalast-hans-im-glueck-ha"
+    },
+    {
+      "titel": "Paradox Loom – begehbares Kunst-Labyrinth für Familien",
+      "datum": "2026-12-26",
+      "zeit": "",
+      "ort": "Karmanoia UG",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "kunst",
+        "museum"
+      ],
+      "alter": "ab 6 Jahren",
+      "alterVon": 6,
+      "preis": "",
+      "beschreibung": "Ein begehbares Kunst-Labyrinth für die ganze Familie.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-26T12:58:08+01:00",
+      "link": "https://www.kindaling.de/museen/paradox-loom-begehbares-kunst-labyrinth-fuer-familien/berlin-mitte",
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-26-paradox-loom-begehbares-kunst-labyrinth-"
+    },
+    {
+      "titel": "Pinocchio",
+      "datum": "2026-12-26",
+      "zeit": "",
+      "ort": "Theater an der Parkaue",
+      "bezirk": "Lichtenberg",
+      "kategorien": [
+        "theater",
+        "indoor"
+      ],
+      "alter": "ab 6 Jahren",
+      "alterVon": 6,
+      "preis": "ab 3 €",
+      "beschreibung": "Uraufführung des Theaterstücks Pinocchio.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-26T12:58:08+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/pinocchio-urauffuehrung/berlin-lichtenberg",
+      "lat": 52.517,
+      "lng": 13.4772,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-26-pinocchio"
+    },
+    {
+      "titel": "Rotkäppchen",
+      "datum": "2026-12-26",
+      "zeit": "",
+      "ort": "Galli Theater Berlin",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "theater",
+        "indoor"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "ab 10 €",
+      "beschreibung": "Märchenaufführung im Galli Theater.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-26T12:58:08+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/rotkaeppchen-galli-theater-berlin-in-den-heckmann-hoefen/berlin-mitte",
+      "lat": 52.5258,
+      "lng": 13.3944,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-26-rotkaeppchen"
     },
     {
       "titel": "Veranstaltungen am 2. Weihnachtsfeiertag",
@@ -216,6 +263,29 @@
       "imRing": true,
       "pankow": true,
       "id": "2026-12-26-veranstaltungen-am-2-weihnachtsfeiertag"
+    },
+    {
+      "titel": "Weihnachten mit Bibi & Tina",
+      "datum": "2026-12-26",
+      "zeit": "",
+      "ort": "Theater des Westens",
+      "bezirk": "Charlottenburg",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 3 Jahren",
+      "alterVon": 3,
+      "preis": "",
+      "beschreibung": "Ein weihnachtliches Theaterstück für die ganze Familie.",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-26T12:58:08+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/weihnachten-mit-bibi-tina-theater-des-westens/berlin-charlottenburg",
+      "lat": 52.5059,
+      "lng": 13.329,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-26-weihnachten-mit-bibi-tina"
     },
     {
       "titel": "Kids Noon Year's Party",
