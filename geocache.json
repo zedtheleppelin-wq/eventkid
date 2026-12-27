@@ -136,6 +136,10 @@
   52.5144,
   13.3365
  ],
+ "berlin tiergarten|tiergarten": [
+  52.5202,
+  13.3705
+ ],
  "berlin treptow|treptow-köpenick": [
   52.4911,
   13.4547
@@ -282,6 +286,7 @@
   52.4123,
   13.2781
  ],
+ "grips theater, berlin tiergarten|mitte": null,
  "grips theater, berlin tiergarten|tiergarten": null,
  "grips theater|mitte": [
   52.5186,
@@ -448,6 +453,10 @@
  "mouse & bear books|friedrichshain": [
   52.508,
   13.4668
+ ],
+ "musikbrauerei|prenzlauer berg": [
+  52.5307,
+  13.4287
  ],
  "märchenhütten, monbijou theater|mitte": null,
  "nachbarschaftshaus urbanstraße, berlin kreuzberg|kreuzberg": [
@@ -628,6 +637,7 @@
   13.4917
  ],
  "stadtteilkomitee wedding|wedding": null,
+ "stiftung humboldt forum im berliner schloss|mitte": null,
  "stiftung stadtmuseum berlin|mitte": null,
  "strandbad jungfernheide|siemensstadt": [
   52.5439,
@@ -763,6 +773,10 @@
  "zirkus cabuwazi|kreuzberg": [
   52.404,
   13.5327
+ ],
+ "zirkus mond, berlin friedrichshain|friedrichshain": [
+  52.5041,
+  13.4556
  ],
  "zirkus mond|friedrichshain": [
   52.5041,
