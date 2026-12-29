@@ -1,6 +1,6 @@
 {
   "status": {
-    "letzteSuche": "2026-12-28T15:53:01+01:00",
+    "letzteSuche": "2026-12-29T15:00:10+01:00",
     "horizontTage": 28
   },
   "events": [
@@ -49,30 +49,32 @@
       "id": "2026-12-27-eisbahnen-in-berlin"
     },
     {
-      "titel": "Music Concert - for children 0-4 years old",
-      "datum": "2026-12-28",
-      "zeit": "10:00",
-      "ort": "Montessori Mother ELC",
-      "bezirk": "Prenzlauer Berg",
+      "titel": "Der kleine Muck",
+      "datum": "2026-12-29",
+      "zeit": "16:00 Uhr",
+      "ort": "Galli Theater Berlin",
+      "bezirk": "Mitte",
       "kategorien": [
         "indoor",
-        "musik"
+        "theater"
       ],
-      "alter": "ab 0 Jahren",
-      "alterVon": 0,
-      "preis": "",
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "ab 10 €",
       "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-28T15:53:01+01:00",
-      "link": "https://www.kindaling.de/krabbelgruppe/music-concert-for-children-0-4-years-old/berlin-prenzlauer-berg",
+      "gefunden": "2026-12-29T15:00:10+01:00",
+      "link": "https://www.kindaling.de/veranstaltungen/berlin",
+      "lat": 52.5258,
+      "lng": 13.3944,
       "imRing": true,
-      "pankow": true,
-      "id": "2026-12-28-music-concert-for-children-0-4-years-old"
+      "pankow": false,
+      "id": "2026-12-29-der-kleine-muck"
     },
     {
-      "titel": "Schneewittchen & Hase und Igel – Märchenhütten",
-      "datum": "2026-12-28",
-      "zeit": "16:00",
+      "titel": "Fischer un sin Fru & Hänsel und Gretel",
+      "datum": "2026-12-29",
+      "zeit": "16:00 Uhr",
       "ort": "Monbijou Theater",
       "bezirk": "Mitte",
       "kategorien": [
@@ -84,40 +86,17 @@
       "preis": "",
       "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-28T15:53:01+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/schneewittchen-hase-und-igel-maerchenhuetten-fuer-kinder-familien/berlin-mitte",
+      "gefunden": "2026-12-29T15:00:10+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/fischer-un-sin-fru-haensel-und-gretel-maerchenhuetten-fuer-kinder-familien/berlin-mitte",
       "lat": 52.5231,
       "lng": 13.3948,
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-28-schneewittchen-hase-und-igel-maerchenhue"
-    },
-    {
-      "titel": "Alles für die Kids #85: Jochen Falck – Die bunte Bonbon-Show",
-      "datum": "2026-12-28",
-      "zeit": "16:00 Uhr",
-      "ort": "Zirkus Mond",
-      "bezirk": "Friedrichshain",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 0 Jahren",
-      "alterVon": 0,
-      "preis": "ab 10 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-28T15:53:01+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/alles-fuer-die-kids-85-jochen-falck-die-bunte-bonbon-show/berlin-friedrichshain",
-      "lat": 52.5041,
-      "lng": 13.4556,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-28-alles-fuer-die-kids-85-jochen-falck-die-"
+      "id": "2026-12-29-fischer-un-sin-fru-haensel-und-gretel"
     },
     {
       "titel": "Zimt & Zauber: Die verhexte Mozartkugel",
-      "datum": "2026-12-28",
+      "datum": "2026-12-29",
       "zeit": "16:00 Uhr",
       "ort": "Wintergarten Berlin",
       "bezirk": "Tiergarten",
@@ -136,97 +115,7 @@
       "lng": 13.3646,
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-28-zimt-zauber-die-verhexte-mozartkugel"
-    },
-    {
-      "titel": "Baby Book Club",
-      "datum": "2026-12-28",
-      "zeit": "",
-      "ort": "Mouse & Bear Books",
-      "bezirk": "Friedrichshain",
-      "kategorien": [
-        "indoor",
-        "kunst"
-      ],
-      "alter": "ab 0 Jahren",
-      "alterVon": 0,
-      "preis": "ab 3 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-28T15:53:01+01:00",
-      "link": "https://www.kindaling.de/lesungen/baby-book-club/berlin-friedrichshain",
-      "lat": 52.508,
-      "lng": 13.4668,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-28-baby-book-club"
-    },
-    {
-      "titel": "Die Maus im Porzellanladen",
-      "datum": "2026-12-28",
-      "zeit": "",
-      "ort": "ATZE Musiktheater",
-      "bezirk": "Wedding",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-28T15:53:01+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/die-maus-im-porzellanladen-atze-musiktheater/berlin-wedding",
-      "lat": 52.5433,
-      "lng": 13.3516,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-28-die-maus-im-porzellanladen"
-    },
-    {
-      "titel": "Komm bald wieder",
-      "datum": "2026-12-28",
-      "zeit": "",
-      "ort": "ATZE Musiktheater",
-      "bezirk": "Wedding",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 3 Jahren",
-      "alterVon": 3,
-      "preis": "",
-      "beschreibung": "Eine Aufführung im ATZE Musiktheater für Kinder ab 3 Jahren.",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-28T15:53:01+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/komm-bald-wieder/berlin-wedding",
-      "lat": 52.5433,
-      "lng": 13.3516,
-      "imRing": true,
-      "pankow": false,
-      "id": "2026-12-28-komm-bald-wieder"
-    },
-    {
-      "titel": "Mein Nussknacker, eine Aufführung für die ganze Familie",
-      "datum": "2026-12-28",
-      "zeit": "",
-      "ort": "Meine Ballettwelt",
-      "bezirk": "stadtweit",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "ab 15 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-28T15:53:01+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/mein-nussknacker-eine-auffuehrung-fuer-die-ganze-familie/berlin",
-      "imRing": true,
-      "pankow": true,
-      "id": "2026-12-28-mein-nussknacker-eine-auffuehrung-fuer-d"
+      "id": "2026-12-29-zimt-zauber-die-verhexte-mozartkugel"
     },
     {
       "titel": "Alles für die Kids #85: Jochen Falck – Die bunte Bonbon-Show",
@@ -267,7 +156,7 @@
       "beschreibung": "",
       "quelle": "kindaling.de",
       "gefunden": "2026-12-28T15:53:01+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
+      "link": "https://www.kindaling.de/kindertheater-shows/die-maus-im-porzellanladen-atze-musiktheater/berlin-wedding",
       "lat": 52.5433,
       "lng": 13.3516,
       "imRing": true,
@@ -287,7 +176,7 @@
       "alter": "ab 3 Jahren",
       "alterVon": 3,
       "preis": "",
-      "beschreibung": "",
+      "beschreibung": "Eine Vorstellung im ATZE Musiktheater für Kinder ab 3 Jahren.",
       "quelle": "kindaling.de",
       "gefunden": "2026-12-28T15:53:01+01:00",
       "link": "https://www.kindaling.de/kindertheater-shows/komm-bald-wieder/berlin-wedding",
@@ -313,7 +202,7 @@
       "beschreibung": "",
       "quelle": "kindaling.de",
       "gefunden": "2026-12-28T15:53:01+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
+      "link": "https://www.kindaling.de/kindertheater-shows/weihnachten-mit-bibi-tina-theater-des-westens/berlin-charlottenburg",
       "lat": 52.5059,
       "lng": 13.329,
       "imRing": true,
@@ -321,27 +210,118 @@
       "id": "2026-12-29-weihnachten-mit-bibi-tina"
     },
     {
-      "titel": "Zimt & Zauber: Die verhexte Mozartkugel",
-      "datum": "2026-12-29",
+      "titel": "Der Winterwald und die verlorene Melodie",
+      "datum": "2026-12-30",
+      "zeit": "16:00 Uhr",
+      "ort": "Bildungs- und Kulturzentrum Peter Edel",
+      "bezirk": "Weißensee",
+      "kategorien": [
+        "indoor",
+        "musik"
+      ],
+      "alter": "ab 0 Jahren",
+      "alterVon": 0,
+      "preis": "ab 8,50 €",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-29T15:00:10+01:00",
+      "link": "https://www.kindaling.de/kinderkonzerte/der-winterwald-und-die-verlorene-melodie-bildungs-und-kulturzentrum-peter-edel/berlin-weissensee",
+      "imRing": false,
+      "pankow": true,
+      "id": "2026-12-30-der-winterwald-und-die-verlorene-melodie"
+    },
+    {
+      "titel": "Da sein - musikalische Erzählung für Kinder",
+      "datum": "2026-12-30",
       "zeit": "",
-      "ort": "Wintergarten Berlin",
-      "bezirk": "Tiergarten",
+      "ort": "ATZE Musiktheater",
+      "bezirk": "Wedding",
+      "kategorien": [
+        "indoor",
+        "theater",
+        "musik"
+      ],
+      "alter": "ab 3 Jahren",
+      "alterVon": 3,
+      "preis": "",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-29T15:00:10+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/da-sein-musikalische-erzaehlung-fuer-kinder/berlin-wedding",
+      "lat": 52.5433,
+      "lng": 13.3516,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-30-da-sein-musikalische-erzaehlung-fuer-kin"
+    },
+    {
+      "titel": "Die Maus im Porzellanladen",
+      "datum": "2026-12-30",
+      "zeit": "",
+      "ort": "ATZE Musiktheater",
+      "bezirk": "Wedding",
       "kategorien": [
         "indoor",
         "theater"
       ],
       "alter": "ab 4 Jahren",
       "alterVon": 4,
-      "preis": "ab 29 €",
+      "preis": "",
       "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-28T15:53:01+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/zimt-zauber-die-verhexte-mozartkugel/berlin-tiergarten",
-      "lat": 52.5022,
-      "lng": 13.3646,
+      "gefunden": "2026-12-29T15:00:10+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/die-maus-im-porzellanladen-atze-musiktheater/berlin-wedding",
+      "lat": 52.5433,
+      "lng": 13.3516,
       "imRing": true,
       "pankow": false,
-      "id": "2026-12-29-zimt-zauber-die-verhexte-mozartkugel"
+      "id": "2026-12-30-die-maus-im-porzellanladen"
+    },
+    {
+      "titel": "Die Schneekönigin",
+      "datum": "2026-12-30",
+      "zeit": "",
+      "ort": "Galli Theater Berlin",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 4 Jahren",
+      "alterVon": 4,
+      "preis": "",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-29T15:00:10+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/die-schneekoenigin-die-schneekoenigin-2/berlin-mitte",
+      "lat": 52.5258,
+      "lng": 13.3944,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-30-die-schneekoenigin"
+    },
+    {
+      "titel": "Weihnachten mit Bibi & Tina",
+      "datum": "2026-12-30",
+      "zeit": "",
+      "ort": "Theater des Westens",
+      "bezirk": "Charlottenburg",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 3 Jahren",
+      "alterVon": 3,
+      "preis": "",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-29T15:00:10+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/weihnachten-mit-bibi-tina-theater-des-westens/berlin-charlottenburg",
+      "lat": 52.5059,
+      "lng": 13.329,
+      "imRing": true,
+      "pankow": false,
+      "id": "2026-12-30-weihnachten-mit-bibi-tina"
     },
     {
       "titel": "Kids Noon Year's Party",
@@ -430,6 +410,28 @@
       "imRing": true,
       "pankow": false,
       "id": "2027-01-03-sonntag-im-nikolaiviertel"
+    },
+    {
+      "titel": "monatliche Spielzeugtauschbörse - Alte Lieblingsstücke bekom",
+      "datum": "2027-01-25",
+      "zeit": "",
+      "ort": "Stadtbibliothek Pankow",
+      "bezirk": "Prenzlauer Berg",
+      "kategorien": [
+        "indoor",
+        "fest"
+      ],
+      "alter": "",
+      "preis": "",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2026-12-29T15:00:10+01:00",
+      "link": "https://www.kindaling.de/feste/monatliche-spielzeugtauschboerse-alte-lieblingsstuecke-bekom/berlin-prenzlauer-berg",
+      "lat": 52.5418,
+      "lng": 13.4408,
+      "imRing": true,
+      "pankow": true,
+      "id": "2027-01-25-monatliche-spielzeugtauschboerse-alte-li"
     }
   ]
 }
