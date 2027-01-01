@@ -276,6 +276,10 @@
   52.5258,
   13.3944
  ],
+ "galli theater, mitte|mitte": [
+  52.5258,
+  13.3944
+ ],
  "gemeindesaal der st. annen-kirche dahlem|steglitz-zehlendorf": null,
  "gertrud-junge-bibliothek, berlin buckow|neukölln": null,
  "gertrud-junge-bibliothek|buckow": [
@@ -295,6 +299,10 @@
  ],
  "grips theater, berlin tiergarten|mitte": null,
  "grips theater, berlin tiergarten|tiergarten": null,
+ "grips theater, mitte|mitte": [
+  52.5186,
+  13.3414
+ ],
  "grips theater|mitte": [
   52.5186,
   13.3414
@@ -677,6 +685,7 @@
  ],
  "theater coq au vin, berlin mitte|mitte": null,
  "theater coq au vin, berlin neukölln|neukölln": null,
+ "theater coq au vin, neukölln|neukölln": null,
  "theater coq au vin|mitte": null,
  "theater coq au vin|neukölln": null,
  "theater der kleinen form, berlin friedrichshain|friedrichshain": [
@@ -707,6 +716,10 @@
   52.5059,
   13.329
  ],
+ "theater des westens, charlottenburg|charlottenburg-wilmersdorf": [
+  52.5059,
+  13.329
+ ],
  "theater des westens|charlottenburg": [
   52.5059,
   13.329
@@ -721,9 +734,14 @@
  "theater jaro gbr|charlottenburg-wilmersdorf": null,
  "theater jaro gbr|wilmersdorf": null,
  "theaterzelt wilmersdorf|wilmersdorf": null,
+ "theaterzelt, wilmersdorf|charlottenburg-wilmersdorf": null,
  "tierpark berlin|friedrichsfelde": [
   52.5016,
   13.5313
+ ],
+ "tierpark|friedrichsfelde": [
+  52.4977,
+  13.523
  ],
  "tomorrow minds lab|berlin": null,
  "ufa-fabrik|tempelhof-schöneberg": [
@@ -753,6 +771,7 @@
   13.2582
  ],
  "waterland gmbh, berlin tegel|reinickendorf": null,
+ "waterland gmbh, tegel|reinickendorf": null,
  "waterland gmbh|reinickendorf": null,
  "waterland gmbh|tegel": null,
  "wintergarten berlin, berlin tiergarten|tiergarten": [
