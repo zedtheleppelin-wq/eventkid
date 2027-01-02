@@ -1,6 +1,6 @@
 {
   "status": {
-    "letzteSuche": "2027-01-01T14:58:40+01:00",
+    "letzteSuche": "2027-01-02T13:40:00+01:00",
     "horizontTage": 28
   },
   "events": [
@@ -49,55 +49,31 @@
       "id": "2026-12-27-eisbahnen-in-berlin"
     },
     {
-      "titel": "Krabbelgruppe im Nachbarschaftshaus Urbanstraße",
-      "datum": "2027-01-01",
-      "zeit": "",
-      "ort": "Nachbarschaftshaus Urbanstraße",
-      "bezirk": "Kreuzberg",
-      "kategorien": [
-        "indoor"
-      ],
-      "alter": "ab 0 Jahren",
-      "alterVon": 0,
-      "preis": "ab 0 €",
-      "beschreibung": "Offenes Treffen für Babys und Kleinkinder mit ihren Eltern.",
-      "quelle": "kindaling.de",
-      "gefunden": "2027-01-01T14:58:40+01:00",
-      "link": "https://www.kindaling.de/sonstige-veranstaltungen/krabbelgruppe-im-nachbarschaftshaus-urbanstrasse/berlin-kreuzberg",
-      "lat": 52.493,
-      "lng": 13.4076,
-      "imRing": true,
-      "pankow": false,
-      "id": "2027-01-01-krabbelgruppe-im-nachbarschaftshaus-urba"
-    },
-    {
-      "titel": "Oh, wie schön ist Panama",
-      "datum": "2027-01-01",
-      "zeit": "",
-      "ort": "ATZE Musiktheater",
-      "bezirk": "Wedding",
+      "titel": "Mein Nussknacker, eine Aufführung für die ganze Familie",
+      "datum": "2027-01-02",
+      "zeit": "10:00–19:00",
+      "ort": "Meine Ballettwelt",
+      "bezirk": "stadtweit",
       "kategorien": [
         "indoor",
         "theater"
       ],
       "alter": "ab 4 Jahren",
       "alterVon": 4,
-      "preis": "",
-      "beschreibung": "Theaterstück nach dem bekannten Kinderbuch im ATZE Musiktheater.",
+      "preis": "ab 15 €",
+      "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2026-12-30T14:12:50+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/oh-wie-schoen-ist-panama-atze-musiktheater/berlin-wedding",
-      "lat": 52.5433,
-      "lng": 13.3516,
+      "gefunden": "2026-12-31T14:30:26+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/mein-nussknacker-eine-auffuehrung-fuer-die-ganze-familie/berlin",
       "imRing": true,
-      "pankow": false,
-      "id": "2027-01-01-oh-wie-schoen-ist-panama"
+      "pankow": true,
+      "id": "2027-01-02-mein-nussknacker"
     },
     {
       "titel": "Das tapfere Schneiderlein",
       "datum": "2027-01-02",
-      "zeit": "",
-      "ort": "Galli Theater, Mitte",
+      "zeit": "15:00",
+      "ort": "Galli Theater Berlin",
       "bezirk": "Mitte",
       "kategorien": [
         "indoor",
@@ -115,6 +91,50 @@
       "imRing": true,
       "pankow": false,
       "id": "2027-01-02-das-tapfere-schneiderlein"
+    },
+    {
+      "titel": "aneinander-vorbei",
+      "datum": "2027-01-02",
+      "zeit": "15:00",
+      "ort": "Grips Theater",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 2 Jahren",
+      "alterVon": 2,
+      "preis": "ab 8 €",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2027-01-01T14:58:40+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
+      "lat": 52.5186,
+      "lng": 13.3414,
+      "imRing": true,
+      "pankow": false,
+      "id": "2027-01-02-aneinander-vorbei"
+    },
+    {
+      "titel": "Bilderbuchkino: Kleine Heldinnen und Helden",
+      "datum": "2027-01-02",
+      "zeit": "",
+      "ort": "Stiftung Humboldt Forum im Berliner Schloss",
+      "bezirk": "Mitte",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 3 Jahren",
+      "alterVon": 3,
+      "preis": "",
+      "beschreibung": "",
+      "quelle": "kindaling.de",
+      "gefunden": "2027-01-02T13:40:00+01:00",
+      "link": "https://www.kindaling.de/lesungen/bilderbuchkino-kleine-heldinnen-und-helden/berlin-mitte",
+      "imRing": true,
+      "pankow": false,
+      "id": "2027-01-02-bilderbuchkino-kleine-heldinnen-und-held"
     },
     {
       "titel": "Du hast angefangen! Nein, du!",
@@ -140,31 +160,10 @@
       "id": "2027-01-02-du-hast-angefangen-nein-du"
     },
     {
-      "titel": "Mein Nussknacker",
-      "datum": "2027-01-02",
-      "zeit": "",
-      "ort": "Meine Ballettwelt",
-      "bezirk": "stadtweit",
-      "kategorien": [
-        "indoor",
-        "theater"
-      ],
-      "alter": "ab 4 Jahren",
-      "alterVon": 4,
-      "preis": "ab 15 €",
-      "beschreibung": "",
-      "quelle": "kindaling.de",
-      "gefunden": "2026-12-31T14:30:26+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
-      "imRing": true,
-      "pankow": true,
-      "id": "2027-01-02-mein-nussknacker"
-    },
-    {
       "titel": "Oh, wie schön ist Panama",
       "datum": "2027-01-02",
       "zeit": "",
-      "ort": "ATZE Musiktheater, Wedding",
+      "ort": "ATZE Musiktheater",
       "bezirk": "Wedding",
       "kategorien": [
         "indoor",
@@ -173,10 +172,10 @@
       "alter": "ab 4 Jahren",
       "alterVon": 4,
       "preis": "",
-      "beschreibung": "",
+      "beschreibung": "Theaterstück nach dem bekannten Kinderbuch.",
       "quelle": "kindaling.de",
       "gefunden": "2027-01-01T14:58:40+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
+      "link": "https://www.kindaling.de/kindertheater-shows/oh-wie-schoen-ist-panama-atze-musiktheater/berlin-wedding",
       "lat": 52.5433,
       "lng": 13.3516,
       "imRing": true,
@@ -187,7 +186,7 @@
       "titel": "Steffi und der Schneemann",
       "datum": "2027-01-02",
       "zeit": "",
-      "ort": "ATZE Musiktheater, Wedding",
+      "ort": "ATZE Musiktheater",
       "bezirk": "Wedding",
       "kategorien": [
         "indoor",
@@ -196,10 +195,10 @@
       "alter": "ab 4 Jahren",
       "alterVon": 4,
       "preis": "",
-      "beschreibung": "",
+      "beschreibung": "Winterliches Theaterstück für Kinder.",
       "quelle": "kindaling.de",
       "gefunden": "2027-01-01T14:58:40+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
+      "link": "https://www.kindaling.de/kindertheater-shows/steffi-und-der-schneemann/berlin-wedding",
       "lat": 52.5433,
       "lng": 13.3516,
       "imRing": true,
@@ -231,9 +230,9 @@
     },
     {
       "titel": "aneinander-vorbei",
-      "datum": "2027-01-02",
-      "zeit": "",
-      "ort": "Grips Theater, Mitte",
+      "datum": "2027-01-03",
+      "zeit": "15:00",
+      "ort": "Grips Theater",
       "bezirk": "Mitte",
       "kategorien": [
         "indoor",
@@ -244,13 +243,36 @@
       "preis": "ab 8 €",
       "beschreibung": "",
       "quelle": "kindaling.de",
-      "gefunden": "2027-01-01T14:58:40+01:00",
+      "gefunden": "2027-01-02T13:40:00+01:00",
       "link": "https://www.kindaling.de/kindertheater-shows/berlin",
       "lat": 52.5186,
       "lng": 13.3414,
       "imRing": true,
       "pankow": false,
-      "id": "2027-01-02-aneinander-vorbei"
+      "id": "2027-01-03-aneinander-vorbei"
+    },
+    {
+      "titel": "Du hast angefangen! Nein, du!",
+      "datum": "2027-01-03",
+      "zeit": "",
+      "ort": "ATZE Musiktheater",
+      "bezirk": "Wedding",
+      "kategorien": [
+        "indoor",
+        "theater"
+      ],
+      "alter": "ab 3 Jahren",
+      "alterVon": 3,
+      "preis": "",
+      "beschreibung": "Ein Theaterstück für die ganze Familie.",
+      "quelle": "kindaling.de",
+      "gefunden": "2027-01-02T13:40:00+01:00",
+      "link": "https://www.kindaling.de/kindertheater-shows/du-hast-angefangen-nein-du-atze-musiktheater/berlin-wedding",
+      "lat": 52.5433,
+      "lng": 13.3516,
+      "imRing": true,
+      "pankow": false,
+      "id": "2027-01-03-du-hast-angefangen-nein-du"
     },
     {
       "titel": "Sonntag im Nikolaiviertel",
@@ -279,8 +301,8 @@
       "titel": "Weihnachten mit Bibi & Tina",
       "datum": "2027-01-03",
       "zeit": "",
-      "ort": "Theater des Westens, Charlottenburg",
-      "bezirk": "Charlottenburg-Wilmersdorf",
+      "ort": "Theater des Westens",
+      "bezirk": "Charlottenburg",
       "kategorien": [
         "indoor",
         "theater"
@@ -288,10 +310,10 @@
       "alter": "ab 3 Jahren",
       "alterVon": 3,
       "preis": "",
-      "beschreibung": "",
+      "beschreibung": "Weihnachtliche Show mit Bibi & Tina.",
       "quelle": "kindaling.de",
       "gefunden": "2027-01-01T14:58:40+01:00",
-      "link": "https://www.kindaling.de/kindertheater-shows/berlin",
+      "link": "https://www.kindaling.de/kindertheater-shows/weihnachten-mit-bibi-tina-theater-des-westens/berlin-charlottenburg",
       "lat": 52.5059,
       "lng": 13.329,
       "imRing": true,
